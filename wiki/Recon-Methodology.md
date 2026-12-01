@@ -106,10 +106,21 @@ Some services respond only to correct Host headers.
 
 Stop when diminishing returns or scope boundaries are reached.
 
+## Phase 0 — Scope Classification (additive 2026)
+
+Classify the target before any tool runs (wide / medium / narrow) using the program’s listed assets, certificate transparency signals, and GitHub organization. Document the classification and the high-value surfaces (admin, API, staging, cloud metadata paths).
+
+Why it works: prevents wasted enumeration on out-of-scope assets and focuses the later phases. When to use: at the start of every engagement, especially when the program lists only a few domains.
+
+Source: https://raw.githubusercontent.com/su6osec/Bug-Bounty-Hunting-Methodology-2026/main/README.md
+
+Related: [[Cloud-IAM-Playbook|cloud playbook]], [[MCP-Security|MCP security]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
+- [[cloud-iam-playbook\|Cloud IAM Playbook]]
 - [[dorking-arsenal\|Dorking Arsenal]]
 - [[home\|Home]]
 - [[learning-path\|Learning Path]]

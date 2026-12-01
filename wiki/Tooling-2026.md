@@ -37,13 +37,19 @@ Current practical tooling for bug-bounty work. Prefer official install methods a
 
 Related pages: [[AI-Agentic-Workflows]], [[Recon-Methodology]]
 
+## Related 2026 surfaces
+
+See [[Cloud-IAM-Playbook|cloud IAM playbook]] for metadata and storage checks, [[MCP-Security|MCP security]] for server review, and [[Web3-Smart-Contract-Playbook|Web3 playbook]] for smart-contract tooling (Slither, Foundry).
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
 - [[ai-agentic-workflows\|AI Agentic Workflows]]
+- [[cloud-iam-playbook\|Cloud IAM Playbook]]
 - [[home\|Home]]
 - [[learning-path\|Learning Path]]
+- [[mcp-security\|MCP Security]]
 - [[nuclei-templates\|Nuclei Templates]]
 - [[recon-methodology\|Recon Methodology]]
 

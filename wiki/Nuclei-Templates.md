@@ -151,6 +151,51 @@ These are teaching examples. Replace indicators with verified ones from advisori
 
 Related pages: [[Recon-Methodology]], [[Tooling-2026]]
 
+## HTTP Fuzzing Templates (additive 2026)
+
+Nuclei supports rule-based fuzzing inside the HTTP request. Use for generic reflection or injection checks without prior knowledge of parameters. Always validate and respect rate limits.
+
+```yaml
+id: fuzz-reflection-xss
+info:
+  name: Basic Reflection Potential XSS Detection
+  author: bug-bounty-wiki
+  severity: info
+  description: Teaching example only. Replace indicators and re-validate.
+  tags: fuzz,xss,example
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}"
+    payloads:
+      reflection:
+        - "6842'\"><9967"
+    stop-at-first-match: true
+    fuzzing:
+      - part: query
+        type: postfix
+        mode: single
+        fuzz:
+          - "{{reflection}}"
+    matchers-condition: and
+    matchers:
+      - type: word
+        part: body
+        words:
+          - "{{reflection}}"
+      - type: word
+        part: header
+        words:
+          - "text/html"
+```
+
+Validate with `nuclei -validate -t template.yaml`. When to use: after you have a live host list and want low-noise reflection checks. Why it works: the fuzzing section injects payloads into query, header, or body according to the declared rules.
+
+Source: https://nuclei.projectdiscovery.io/templating-guide/protocols/http/http-fuzzing/
+
+Related: [[MCP-Security|MCP security]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
@@ -158,5 +203,6 @@ Related pages: [[Recon-Methodology]], [[Tooling-2026]]
 - [[dorking-arsenal\|Dorking Arsenal]]
 - [[home\|Home]]
 - [[learning-path\|Learning Path]]
+- [[web3-smart-contract-playbook\|Web3 Smart Contract Playbook]]
 
 <!-- backlinks:auto-end -->

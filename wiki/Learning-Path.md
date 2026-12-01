@@ -81,10 +81,17 @@ A five-stage progression synthesized from public 2025–2026 sources. Each stage
 
 Related pages: [[Recon-Methodology]], [[Tooling-2026]]
 
+## Specialisation pointers (additive 2026)
+
+- Cloud / IAM: [[Cloud-IAM-Playbook|cloud playbook]]
+- MCP / agentic tooling: [[MCP-Security|MCP security]]
+- Web3 / smart contracts: [[Web3-Smart-Contract-Playbook|Web3 playbook]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
 - [[home\|Home]]
+- [[web3-smart-contract-playbook\|Web3 Smart Contract Playbook]]
 
 <!-- backlinks:auto-end -->

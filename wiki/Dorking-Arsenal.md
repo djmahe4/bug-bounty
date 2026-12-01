@@ -106,6 +106,10 @@ Operators for Google, Shodan, and GitHub. A result is a lead, not a vulnerabilit
 
 Related pages: [[Recon-Methodology]], [[Nuclei-Templates]]
 
+## Related surfaces
+
+Cloud storage and IAM leads often start from GitHub or Shodan hits; see [[Cloud-IAM-Playbook|cloud playbook]]. Smart-contract programs are listed on Immunefi and similar platforms; see [[Web3-Smart-Contract-Playbook|Web3 playbook]].
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

@@ -67,12 +67,22 @@ An MCP server exposes tools to an agent. Common risks observed in 2025–2026 in
 
 Related pages: [[Tooling-2026]], [[validation-skill]]
 
+## Autonomous Framework Notes (additive 2026)
+
+Google Threat Intelligence Group (November 2026) reported operational use of multi-agent frameworks (ARTEX, HexStrike AI and others) for reconnaissance and limited exploitation stages. Prefer deterministic pipelines with narrow LLM helpers (tag selection, false-positive filtering) over fully autonomous agents.
+
+MCP servers continue to surface OAuth Dynamic Client Registration issues that enable one-click account takeover when redirect-URI validation or consent is weak (Salt Labs, December 2026). See [[MCP-Security|MCP security playbook]] for the checklist.
+
+Related: [[Cloud-IAM-Playbook|cloud IAM]], [[Web3-Smart-Contract-Playbook|Web3 playbook]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
+- [[cloud-iam-playbook\|Cloud IAM Playbook]]
 - [[home\|Home]]
 - [[learning-path\|Learning Path]]
+- [[mcp-security\|MCP Security]]
 - [[tooling-2026\|Tooling 2026]]
 - [[validation-skill\|Validation Skill]]
 

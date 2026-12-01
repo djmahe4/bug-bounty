@@ -34,5 +34,7 @@ Related pages: [[Recon-Methodology]], [[AI-Agentic-Workflows]]
 ## Backlinks
 
 - [[ai-agentic-workflows\|AI Agentic Workflows]]
+- [[mcp-security\|MCP Security]]
+- [[web3-smart-contract-playbook\|Web3 Smart Contract Playbook]]
 
 <!-- backlinks:auto-end -->

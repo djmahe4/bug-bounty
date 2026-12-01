@@ -1,0 +1,83 @@
+---
+title: Cloud IAM Playbook
+category: exploitation
+tags:
+- cloud
+- iam
+- azure
+- aws
+- metadata
+order: 35
+---
+
+# Cloud IAM Playbook
+
+Purpose: Operational checks for cloud identity and access misconfigurations that appear in 2025–2026 bug-bounty programs (Azure, AWS, GCP). Focus on metadata endpoints, over-privileged roles, and public storage. Always confirm scope and ownership before any request.
+
+## Workflow
+
+### Metadata and Instance Identity (AWS / Azure / GCP)
+
+```bash
+# AWS IMDSv1 (only if SSRF or local confirmed and in scope)
+curl -s http://169.254.169.254/latest/meta-data/iam/security-credentials/
+
+# Azure IMDS
+curl -s -H "Metadata:true" "http://169.254.169.254/metadata/instance?api-version=2021-02-01"
+
+# GCP
+curl -s -H "Metadata-Flavor: Google" http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/token
+```
+
+Why it works: Many SSRF or SSRF-like findings still reach the link-local metadata service when the instance has not enforced IMDSv2 or equivalent. When to use: After a confirmed SSRF to an internal host, or when testing a known cloud-hosted origin IP that is in scope.
+
+### Public Storage and Role Enumeration
+
+```bash
+# AWS S3 unauthenticated list (scope-checked bucket name)
+aws s3 ls s3://example-bucket --no-sign-request
+
+# Azure blob
+az storage blob list --account-name exampleacct --container-name public --auth-mode login
+
+# GCP
+gsutil ls gs://example-bucket
+```
+
+### IAM Policy Review (when credentials are obtained via legitimate PoC)
+
+```bash
+# AWS
+aws iam get-user
+aws iam list-attached-user-policies --user-name $(aws sts get-caller-identity --query Arn --output text | cut -d/ -f2)
+
+# Azure
+az role assignment list --assignee $(az account show --query user.name -o tsv)
+```
+
+## Pitfalls
+
+- Metadata access without a prior in-scope SSRF or local foothold is out of scope on most programs.
+- Microsoft’s November 2026 Identity and Azure bounty revisions organize awards by root cause (code injection, authentication issues, SSRF, information disclosure) and cap selected critical Identity findings at $100k; always read the current MSRC tables.
+- Highly privileged admin actions that an administrator is already allowed to perform are typically excluded.
+- Do not exfiltrate real customer data; stop at the minimal proof that a role or key is usable.
+
+## Sources
+
+- https://raw.githubusercontent.com/su6osec/Bug-Bounty-Hunting-Methodology-2026/main/README.md (cloud sections)
+- https://cybersecuritynews.com/microsoft-revamps-entra-id-bug-bounty/ (2026-12-01)
+- https://github.com/su6osec/Bug-Bounty-Hunting-Methodology-2026
+
+Related: [[Recon-Methodology|recon pipeline]], [[AI-Agentic-Workflows|agentic workflows]], [[Tooling-2026|tooling]]
+
+<!-- backlinks:auto-start -->
+
+## Backlinks
+
+- [[ai-agentic-workflows\|AI Agentic Workflows]]
+- [[dorking-arsenal\|Dorking Arsenal]]
+- [[learning-path\|Learning Path]]
+- [[recon-methodology\|Recon Methodology]]
+- [[tooling-2026\|Tooling 2026]]
+
+<!-- backlinks:auto-end -->

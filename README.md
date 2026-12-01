@@ -162,3 +162,9 @@ Additive wiki and skills generated from 2025–2026 public methodologies. Indexe
   - [skills/recon-skill.md](skills/recon-skill.md)
   - [skills/validation-skill.md](skills/validation-skill.md)
   - [skills/report-writing-skill.md](skills/report-writing-skill.md)
+
+## 2026 Additions (auto-curated)
+- [Cloud IAM Playbook](wiki/Cloud-IAM-Playbook.md) — metadata, storage, and IAM checks for cloud programs
+- [MCP Security](wiki/MCP-Security.md) — OWASP MCP Top 10 and OAuth failure modes
+- [Web3 Smart Contract Playbook](wiki/Web3-Smart-Contract-Playbook.md) — platforms and common high-impact classes
+- [MCP Security Skill](skills/mcp-security-skill.md) — operational review workflow before connecting servers
