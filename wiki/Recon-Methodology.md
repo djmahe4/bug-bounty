@@ -114,12 +114,13 @@ Why it works: prevents wasted enumeration on out-of-scope assets and focuses the
 
 Source: https://raw.githubusercontent.com/su6osec/Bug-Bounty-Hunting-Methodology-2026/main/README.md
 
-Related: [[Cloud-IAM-Playbook|cloud playbook]], [[MCP-Security|MCP security]]
+Related: [[Cloud-IAM-Playbook|cloud playbook]], [[MCP-Security|MCP security]], [[Access-Control-Playbook|access control]]
 
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
+- [[access-control-playbook\|Access Control Playbook]]
 - [[cloud-iam-playbook\|Cloud IAM Playbook]]
 - [[dorking-arsenal\|Dorking Arsenal]]
 - [[home\|Home]]

@@ -1,8 +1,33 @@
 {
   "broken": [],
-  "generated_at": "2026-12-01T22:42:08Z",
+  "generated_at": "2026-12-02T22:44:19Z",
   "orphans": [],
   "pages": {
+    "access-control-playbook": {
+      "category": "exploitation",
+      "in_links": [
+        "ai-agentic-workflows",
+        "cloud-iam-playbook",
+        "learning-path",
+        "nuclei-templates",
+        "recon-methodology",
+        "validation-skill"
+      ],
+      "out_links": [
+        "cloud-iam-playbook",
+        "nuclei-templates",
+        "recon-methodology",
+        "validation-skill"
+      ],
+      "tags": [
+        "idor",
+        "bola",
+        "access-control",
+        "api",
+        "owasp"
+      ],
+      "title": "Access Control Playbook"
+    },
     "ai-agentic-workflows": {
       "category": "methodology",
       "in_links": [
@@ -14,6 +39,7 @@
         "validation-skill"
       ],
       "out_links": [
+        "access-control-playbook",
         "cloud-iam-playbook",
         "mcp-security",
         "tooling-2026",
@@ -32,6 +58,7 @@
     "cloud-iam-playbook": {
       "category": "exploitation",
       "in_links": [
+        "access-control-playbook",
         "ai-agentic-workflows",
         "dorking-arsenal",
         "learning-path",
@@ -39,6 +66,7 @@
         "tooling-2026"
       ],
       "out_links": [
+        "access-control-playbook",
         "ai-agentic-workflows",
         "recon-methodology",
         "tooling-2026"
@@ -98,6 +126,7 @@
         "web3-smart-contract-playbook"
       ],
       "out_links": [
+        "access-control-playbook",
         "ai-agentic-workflows",
         "cloud-iam-playbook",
         "mcp-security",
@@ -140,12 +169,14 @@
     "nuclei-templates": {
       "category": "exploitation",
       "in_links": [
+        "access-control-playbook",
         "dorking-arsenal",
         "home",
         "learning-path",
         "web3-smart-contract-playbook"
       ],
       "out_links": [
+        "access-control-playbook",
         "mcp-security",
         "recon-methodology",
         "tooling-2026"
@@ -161,6 +192,7 @@
     "recon-methodology": {
       "category": "recon",
       "in_links": [
+        "access-control-playbook",
         "cloud-iam-playbook",
         "dorking-arsenal",
         "home",
@@ -170,6 +202,7 @@
         "validation-skill"
       ],
       "out_links": [
+        "access-control-playbook",
         "cloud-iam-playbook",
         "dorking-arsenal",
         "mcp-security",
@@ -214,11 +247,13 @@
     "validation-skill": {
       "category": "methodology",
       "in_links": [
+        "access-control-playbook",
         "ai-agentic-workflows",
         "mcp-security",
         "web3-smart-contract-playbook"
       ],
       "out_links": [
+        "access-control-playbook",
         "ai-agentic-workflows",
         "recon-methodology"
       ],

@@ -29,10 +29,28 @@ Answer “yes” to all seven before drafting a report. See the skill file for t
 
 Related pages: [[Recon-Methodology]], [[AI-Agentic-Workflows]]
 
+## 2026 Platform Rules for Validation (additive)
+
+HackerOne documentation indicates severity becomes a required field on bug-bounty, VDP, and challenge programs from 21 September 2026 (programs may opt out). Bugcrowd March 2026 rules place accounts with repeated invalid reports under review. Multiple 2026 write-ups treat an AI-generated summary as a lead generator only; the human must reproduce the finding on the vendor’s production or approved environment.
+
+Proof location affects rating:
+- Local laptop / container only → often informational unless reachability is shown.
+- Researcher-controlled deployment on the vendor platform → eligible, rated on demonstrated impact.
+- Vendor production services → full severity (follow testing rules exactly).
+
+Why it works: platforms now penalize unvalidated or AI-only submissions. When to use: before every report, after the seven questions are answered “yes”.
+
+Sources:
+- https://xhack.io/blog/bug-bounty-methodology
+- https://abhihackz.com/blog/bug-bounty-2026-playbook
+
+Related: [[Access-Control-Playbook|access control]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
+- [[access-control-playbook\|Access Control Playbook]]
 - [[ai-agentic-workflows\|AI Agentic Workflows]]
 - [[mcp-security\|MCP Security]]
 - [[web3-smart-contract-playbook\|Web3 Smart Contract Playbook]]

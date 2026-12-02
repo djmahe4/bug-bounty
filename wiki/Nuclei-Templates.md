@@ -196,10 +196,31 @@ Source: https://nuclei.projectdiscovery.io/templating-guide/protocols/http/http-
 
 Related: [[MCP-Security|MCP security]]
 
+## Nuclei Templates v10.5.3 and Community Fuzzing (additive 2026)
+
+projectdiscovery/nuclei-templates v10.5.3 (released 27 November 2026) expanded KEV coverage: 454 CISA KEV templates and 1449 VulnCheck KEV templates, with 407 covering both catalogs. Prefer the official templates for known vulnerabilities; use community collections only after review.
+
+Community fuzzing templates (e.g., projectdiscovery/fuzzing-templates and reewardius/nuclei-fast-templates) supply rule-based injection templates for XSS, SQLi, SSRF, SSTI, LFI, and open redirects. Run them with rate limits after you already have a live host or URL list.
+
+```bash
+# Example: after katana or gau has produced URLs
+nuclei -l live_urls.txt -tags fuzzing-req -dast -t /path/to/fuzzing-templates/ -rl 50 -c 20
+```
+
+Why it works: the fuzzing section of a template injects payloads according to declared parts (query, header, body) without requiring prior parameter knowledge. When to use: low-noise reflection or injection checks on an already-scoped live list. Always run `nuclei -validate` on any template you add or modify.
+
+Sources:
+- https://github.com/projectdiscovery/nuclei-templates/releases/tag/v10.5.3
+- https://github.com/projectdiscovery/fuzzing-templates
+- https://github.com/reewardius/nuclei-fast-templates
+
+Related: [[Access-Control-Playbook|access control]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
+- [[access-control-playbook\|Access Control Playbook]]
 - [[dorking-arsenal\|Dorking Arsenal]]
 - [[home\|Home]]
 - [[learning-path\|Learning Path]]

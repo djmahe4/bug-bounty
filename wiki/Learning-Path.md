@@ -86,6 +86,7 @@ Related pages: [[Recon-Methodology]], [[Tooling-2026]]
 - Cloud / IAM: [[Cloud-IAM-Playbook|cloud playbook]]
 - MCP / agentic tooling: [[MCP-Security|MCP security]]
 - Web3 / smart contracts: [[Web3-Smart-Contract-Playbook|Web3 playbook]]
+- Access control / IDOR: [[Access-Control-Playbook|access control playbook]]
 
 <!-- backlinks:auto-start -->
 

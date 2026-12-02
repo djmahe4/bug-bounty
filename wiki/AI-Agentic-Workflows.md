@@ -75,6 +75,20 @@ MCP servers continue to surface OAuth Dynamic Client Registration issues that en
 
 Related: [[Cloud-IAM-Playbook|cloud IAM]], [[Web3-Smart-Contract-Playbook|Web3 playbook]]
 
+## Narrow LLM Helpers and Agent Skill Security (additive 2026)
+
+RedAmon (November 2026) documents injecting the LLM only in small, well-scoped doses inside an otherwise deterministic recon pipeline (extension planning, nuclei tag selection, false-positive filtering, WAF classification). The same target produces the same graph; the LLM replaces one brittle heuristic then returns control to the pipeline. Prefer this pattern over fully autonomous agents.
+
+Agent skill marketplaces (December 2026) showed that static scanners miss the majority of malicious skills; hybrid static + dynamic + LLM analysis raised detection F1 but still produced false positives. Before installing any third-party agent skill or MCP server, run it in a sandbox with decoy credentials.
+
+Why it works: narrow helpers keep the audit trail and reproducibility of a scripted pipeline while reducing manual triage of noisy output. When to use: after the deterministic phases (subfinder → httpx → katana) have finished and you need prioritization or tag selection.
+
+Sources:
+- https://www.redamon.org/docs/ai-in-the-recon-pipeline
+- https://adversa.ai/blog/top-agent-skill-security-resources-december-2026/
+
+Related: [[Access-Control-Playbook|access control]], [[MCP-Security|MCP security]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

@@ -68,12 +68,13 @@ az role assignment list --assignee $(az account show --query user.name -o tsv)
 - https://cybersecuritynews.com/microsoft-revamps-entra-id-bug-bounty/ (2026-12-01)
 - https://github.com/su6osec/Bug-Bounty-Hunting-Methodology-2026
 
-Related: [[Recon-Methodology|recon pipeline]], [[AI-Agentic-Workflows|agentic workflows]], [[Tooling-2026|tooling]]
+Related: [[Recon-Methodology|recon pipeline]], [[AI-Agentic-Workflows|agentic workflows]], [[Tooling-2026|tooling]], [[Access-Control-Playbook|access control]]
 
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
+- [[access-control-playbook\|Access Control Playbook]]
 - [[ai-agentic-workflows\|AI Agentic Workflows]]
 - [[dorking-arsenal\|Dorking Arsenal]]
 - [[learning-path\|Learning Path]]
