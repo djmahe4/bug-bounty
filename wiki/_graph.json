@@ -1,0 +1,327 @@
+{
+  "broken": [],
+  "generated_at": "2026-12-03T22:42:13Z",
+  "orphans": [],
+  "pages": {
+    "access-control-playbook": {
+      "category": "exploitation",
+      "in_links": [
+        "ai-agentic-workflows",
+        "ai-chatbot-and-llm-surface",
+        "cloud-iam-playbook",
+        "learning-path",
+        "nuclei-templates",
+        "recon-methodology",
+        "validation-skill"
+      ],
+      "out_links": [
+        "ai-chatbot-and-llm-surface",
+        "cloud-iam-playbook",
+        "nuclei-templates",
+        "recon-methodology",
+        "validation-skill"
+      ],
+      "tags": [
+        "idor",
+        "bola",
+        "access-control",
+        "api",
+        "owasp"
+      ],
+      "title": "Access Control Playbook"
+    },
+    "ai-agentic-workflows": {
+      "category": "methodology",
+      "in_links": [
+        "ai-chatbot-and-llm-surface",
+        "cloud-iam-playbook",
+        "home",
+        "learning-path",
+        "mcp-security",
+        "tooling-2026",
+        "validation-skill",
+        "web3-smart-contract-playbook"
+      ],
+      "out_links": [
+        "access-control-playbook",
+        "ai-chatbot-and-llm-surface",
+        "cloud-iam-playbook",
+        "mcp-security",
+        "tooling-2026",
+        "validation-skill",
+        "web3-smart-contract-playbook"
+      ],
+      "tags": [
+        "ai",
+        "agentic",
+        "mcp",
+        "triage",
+        "workflow"
+      ],
+      "title": "AI Agentic Workflows"
+    },
+    "ai-chatbot-and-llm-surface": {
+      "category": "exploitation",
+      "in_links": [
+        "access-control-playbook",
+        "ai-agentic-workflows",
+        "cloud-iam-playbook",
+        "recon-methodology",
+        "validation-skill"
+      ],
+      "out_links": [
+        "access-control-playbook",
+        "ai-agentic-workflows",
+        "dorking-arsenal",
+        "recon-methodology",
+        "validation-skill"
+      ],
+      "tags": [
+        "ai",
+        "chatbot",
+        "prompt-injection",
+        "llm",
+        "rag"
+      ],
+      "title": "AI Chatbot and LLM Attack Surface"
+    },
+    "cloud-iam-playbook": {
+      "category": "exploitation",
+      "in_links": [
+        "access-control-playbook",
+        "ai-agentic-workflows",
+        "dorking-arsenal",
+        "learning-path",
+        "recon-methodology",
+        "tooling-2026"
+      ],
+      "out_links": [
+        "access-control-playbook",
+        "ai-agentic-workflows",
+        "ai-chatbot-and-llm-surface",
+        "recon-methodology",
+        "tooling-2026"
+      ],
+      "tags": [
+        "cloud",
+        "iam",
+        "azure",
+        "aws",
+        "metadata"
+      ],
+      "title": "Cloud IAM Playbook"
+    },
+    "dorking-arsenal": {
+      "category": "recon",
+      "in_links": [
+        "ai-chatbot-and-llm-surface",
+        "home",
+        "recon-methodology"
+      ],
+      "out_links": [
+        "cloud-iam-playbook",
+        "nuclei-templates",
+        "recon-methodology",
+        "web3-smart-contract-playbook"
+      ],
+      "tags": [
+        "dorking",
+        "google",
+        "shodan",
+        "github",
+        "osint"
+      ],
+      "title": "Dorking Arsenal"
+    },
+    "home": {
+      "category": "meta",
+      "in_links": [],
+      "out_links": [
+        "ai-agentic-workflows",
+        "dorking-arsenal",
+        "learning-path",
+        "nuclei-templates",
+        "recon-methodology",
+        "tooling-2026"
+      ],
+      "tags": [
+        "wiki",
+        "index",
+        "overview"
+      ],
+      "title": "Home"
+    },
+    "learning-path": {
+      "category": "fundamentals",
+      "in_links": [
+        "home",
+        "web3-smart-contract-playbook"
+      ],
+      "out_links": [
+        "access-control-playbook",
+        "ai-agentic-workflows",
+        "cloud-iam-playbook",
+        "mcp-security",
+        "nuclei-templates",
+        "recon-methodology",
+        "tooling-2026",
+        "web3-smart-contract-playbook"
+      ],
+      "tags": [
+        "learning",
+        "roadmap",
+        "fundamentals",
+        "practice"
+      ],
+      "title": "Learning Path"
+    },
+    "mcp-security": {
+      "category": "methodology",
+      "in_links": [
+        "ai-agentic-workflows",
+        "learning-path",
+        "nuclei-templates",
+        "recon-methodology",
+        "tooling-2026"
+      ],
+      "out_links": [
+        "ai-agentic-workflows",
+        "tooling-2026",
+        "validation-skill"
+      ],
+      "tags": [
+        "mcp",
+        "ai",
+        "oauth",
+        "owasp",
+        "tool-poisoning"
+      ],
+      "title": "MCP Security"
+    },
+    "nuclei-templates": {
+      "category": "exploitation",
+      "in_links": [
+        "access-control-playbook",
+        "dorking-arsenal",
+        "home",
+        "learning-path",
+        "web3-smart-contract-playbook"
+      ],
+      "out_links": [
+        "access-control-playbook",
+        "mcp-security",
+        "recon-methodology",
+        "tooling-2026"
+      ],
+      "tags": [
+        "nuclei",
+        "templates",
+        "yaml",
+        "scanning"
+      ],
+      "title": "Nuclei Templates"
+    },
+    "recon-methodology": {
+      "category": "recon",
+      "in_links": [
+        "access-control-playbook",
+        "ai-chatbot-and-llm-surface",
+        "cloud-iam-playbook",
+        "dorking-arsenal",
+        "home",
+        "learning-path",
+        "nuclei-templates",
+        "tooling-2026",
+        "validation-skill"
+      ],
+      "out_links": [
+        "access-control-playbook",
+        "ai-chatbot-and-llm-surface",
+        "cloud-iam-playbook",
+        "dorking-arsenal",
+        "mcp-security",
+        "tooling-2026"
+      ],
+      "tags": [
+        "recon",
+        "subfinder",
+        "httpx",
+        "katana",
+        "dnsx"
+      ],
+      "title": "Recon Methodology"
+    },
+    "tooling-2026": {
+      "category": "tooling",
+      "in_links": [
+        "ai-agentic-workflows",
+        "cloud-iam-playbook",
+        "home",
+        "learning-path",
+        "mcp-security",
+        "nuclei-templates",
+        "recon-methodology"
+      ],
+      "out_links": [
+        "ai-agentic-workflows",
+        "cloud-iam-playbook",
+        "mcp-security",
+        "recon-methodology",
+        "web3-smart-contract-playbook"
+      ],
+      "tags": [
+        "tools",
+        "nuclei",
+        "subfinder",
+        "mcp",
+        "agentic"
+      ],
+      "title": "Tooling 2026"
+    },
+    "validation-skill": {
+      "category": "methodology",
+      "in_links": [
+        "access-control-playbook",
+        "ai-agentic-workflows",
+        "ai-chatbot-and-llm-surface",
+        "mcp-security",
+        "web3-smart-contract-playbook"
+      ],
+      "out_links": [
+        "access-control-playbook",
+        "ai-agentic-workflows",
+        "ai-chatbot-and-llm-surface",
+        "recon-methodology"
+      ],
+      "tags": [
+        "validation",
+        "triage",
+        "skill"
+      ],
+      "title": "Validation Skill"
+    },
+    "web3-smart-contract-playbook": {
+      "category": "exploitation",
+      "in_links": [
+        "ai-agentic-workflows",
+        "dorking-arsenal",
+        "learning-path",
+        "tooling-2026"
+      ],
+      "out_links": [
+        "ai-agentic-workflows",
+        "learning-path",
+        "nuclei-templates",
+        "validation-skill"
+      ],
+      "tags": [
+        "web3",
+        "smart-contract",
+        "immunefi",
+        "reentrancy",
+        "slither"
+      ],
+      "title": "Web3 Smart Contract Playbook"
+    }
+  }
+}

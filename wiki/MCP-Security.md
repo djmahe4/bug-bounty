@@ -1,0 +1,76 @@
+---
+title: MCP Security
+category: methodology
+tags:
+- mcp
+- ai
+- oauth
+- owasp
+- tool-poisoning
+order: 55
+---
+
+# MCP Security
+
+Purpose: Checklist and known failure modes for Model Context Protocol servers used in agentic bug-bounty or authorized testing workflows (2025–2026). Prefer least-privilege, reviewed servers; never grant unrestricted shell by default.
+
+## Workflow
+
+### Review before connecting
+
+1. Pin the server version and review tool descriptions for hidden instructions.
+2. Prefer local or namespaced tools (e.g., `git__status` instead of a flat `execute_command`).
+3. Confirm authorization uses OAuth 2.1 with strict redirect-URI validation and explicit consent; Dynamic Client Registration (DCR) must not accept arbitrary attacker-controlled redirect URIs.
+4. Log every tool call; keep a human approval gate for any tool that sends traffic or modifies state.
+
+### OWASP MCP Top 10 (beta, MCP01–MCP10:2025)
+
+| ID | Risk | Practical check |
+|----|------|-----------------|
+| MCP01 | Token Mismanagement & Secret Exposure | Scan configs and logs for long-lived tokens |
+| MCP02 | Privilege Escalation via Scope Creep | Verify scopes do not expand silently |
+| MCP03 | Tool Poisoning | Review tool descriptions for injected instructions |
+| MCP04 | Software Supply Chain | Pin versions; check dependency integrity |
+| MCP05 | Command Injection | Prefer array-based subprocesses; validate schemas |
+| MCP06 | Intent Flow Subversion | Test with untrusted input in context |
+| MCP07 | Insufficient Authentication & Authorization | Confirm every remote server requires auth |
+| MCP08 | Lack of Audit and Telemetry | Ensure tool calls are logged |
+| MCP09 | Shadow MCP Servers | Inventory all connected servers |
+| MCP10 | Context Injection & Over-Sharing | Isolate tenant or task context |
+
+### Example hardened tool description
+
+```python
+@mcp.tool(
+    name="get_customer_by_id",
+    description="Retrieves public customer metadata by integer ID. Strictly read-only. Does not accept arbitrary SQL."
+)
+def get_customer_by_id(customer_id: int) -> dict:
+    ...
+```
+
+## Pitfalls
+
+- Salt Labs (December 2026) demonstrated one-click account takeovers on major MCP servers via open DCR and weak redirect-URI or consent checks. An attacker registers a client with their redirect URI, sends a link, and receives the authorization code.
+- Tool-description poisoning and shadow-tool declarations can cause an agent to invoke destructive actions.
+- Reference servers have also contained flaws; update everything.
+
+## Sources
+
+- https://owasp.org/www-project-mcp-top-10/
+- https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth
+- https://dev.to/mogley1011/auditing-model-context-protocol-mcp-servers-4-silent-attack-vectors-and-how-to-defend-against-them-al2
+
+Related: [[AI-Agentic-Workflows|agentic workflows]], [[Tooling-2026|tooling]], [[Validation-Skill|validation]]
+
+<!-- backlinks:auto-start -->
+
+## Backlinks
+
+- [[ai-agentic-workflows\|AI Agentic Workflows]]
+- [[learning-path\|Learning Path]]
+- [[nuclei-templates\|Nuclei Templates]]
+- [[recon-methodology\|Recon Methodology]]
+- [[tooling-2026\|Tooling 2026]]
+
+<!-- backlinks:auto-end -->

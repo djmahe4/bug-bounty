@@ -1,0 +1,229 @@
+---
+title: Nuclei Templates
+category: exploitation
+tags:
+- nuclei
+- templates
+- yaml
+- scanning
+order: 30
+aliases:
+- nuclei
+---
+
+# Nuclei Templates
+
+Anatomy of a Nuclei template and three complete, self-contained examples. Always validate before use. See [[Recon-Methodology]] for target lists and [[Tooling-2026]] for the install command.
+
+## Anatomy
+
+```yaml
+id: unique-template-id          # required, kebab-case
+info:
+  name: Human-readable name
+  author: your-handle
+  severity: info|low|medium|high|critical
+  description: What it detects and why
+  reference:
+    - https://example.com/advisory
+  tags: cve,exposure,takeover
+  metadata:
+    max-request: 1
+
+http:                           # or dns:, tcp:, etc.
+  - method: GET
+    path:
+      - "{{BaseURL}}/path"
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+      - type: word
+        words:
+          - "indicator"
+        part: body
+    extractors:                 # optional
+      - type: regex
+        regex:
+          - 'version["\s:]+([0-9.]+)'
+```
+
+Validate with:
+
+```bash
+nuclei -validate -t path/to/template.yaml
+```
+
+## Template 1 — CVE version + path matcher (example)
+
+```yaml
+id: example-apache-path-version
+info:
+  name: Example Apache Path and Version Indicator
+  author: bug-bounty-wiki
+  severity: info
+  description: Detects a sample path and version string. Replace with real indicators after research.
+  tags: cve,apache,example
+  metadata:
+    max-request: 1
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/server-status"
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+      - type: word
+        words:
+          - "Apache Server Status"
+          - "Server Version"
+        condition: and
+        part: body
+    extractors:
+      - type: regex
+        name: version
+        part: body
+        regex:
+          - 'Server Version: Apache/([0-9.]+)'
+```
+
+## Template 2 — Fuzzing template for API parameters
+
+```yaml
+id: example-api-param-fuzz
+info:
+  name: Example API Parameter Reflection Check
+  author: bug-bounty-wiki
+  severity: info
+  description: Sends a canary value in common API parameters and checks for reflection. For authorized testing only.
+  tags: api,fuzz,example
+  metadata:
+    max-request: 3
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}/api/v1/users?id={{fuzz}}"
+      - "{{BaseURL}}/api/v1/search?q={{fuzz}}"
+      - "{{BaseURL}}/api/v1/profile?user={{fuzz}}"
+    payloads:
+      fuzz:
+        - "wiki-canary-12345"
+    matchers:
+      - type: word
+        words:
+          - "wiki-canary-12345"
+        part: body
+```
+
+## Template 3 — Subdomain-takeover CNAME check
+
+```yaml
+id: example-subdomain-takeover-cname
+info:
+  name: Example Subdomain Takeover CNAME Indicator
+  author: bug-bounty-wiki
+  severity: info
+  description: Looks for common unclaimed CNAME targets. Confirm with the provider before reporting.
+  tags: takeover,dns,example
+  metadata:
+    max-request: 1
+
+dns:
+  - name: "{{FQDN}}"
+    type: CNAME
+    matchers-condition: or
+    matchers:
+      - type: word
+        words:
+          - "github.io"
+          - "herokuapp.com"
+          - "s3.amazonaws.com"
+          - "azurewebsites.net"
+        part: answer
+```
+
+These are teaching examples. Replace indicators with verified ones from advisories and re-run `nuclei -validate` before any scan.
+
+Related pages: [[Recon-Methodology]], [[Tooling-2026]]
+
+## HTTP Fuzzing Templates (additive 2026)
+
+Nuclei supports rule-based fuzzing inside the HTTP request. Use for generic reflection or injection checks without prior knowledge of parameters. Always validate and respect rate limits.
+
+```yaml
+id: fuzz-reflection-xss
+info:
+  name: Basic Reflection Potential XSS Detection
+  author: bug-bounty-wiki
+  severity: info
+  description: Teaching example only. Replace indicators and re-validate.
+  tags: fuzz,xss,example
+
+http:
+  - method: GET
+    path:
+      - "{{BaseURL}}"
+    payloads:
+      reflection:
+        - "6842'\"><9967"
+    stop-at-first-match: true
+    fuzzing:
+      - part: query
+        type: postfix
+        mode: single
+        fuzz:
+          - "{{reflection}}"
+    matchers-condition: and
+    matchers:
+      - type: word
+        part: body
+        words:
+          - "{{reflection}}"
+      - type: word
+        part: header
+        words:
+          - "text/html"
+```
+
+Validate with `nuclei -validate -t template.yaml`. When to use: after you have a live host list and want low-noise reflection checks. Why it works: the fuzzing section injects payloads into query, header, or body according to the declared rules.
+
+Source: https://nuclei.projectdiscovery.io/templating-guide/protocols/http/http-fuzzing/
+
+Related: [[MCP-Security|MCP security]]
+
+## Nuclei Templates v10.5.3 and Community Fuzzing (additive 2026)
+
+projectdiscovery/nuclei-templates v10.5.3 (released 27 November 2026) expanded KEV coverage: 454 CISA KEV templates and 1449 VulnCheck KEV templates, with 407 covering both catalogs. Prefer the official templates for known vulnerabilities; use community collections only after review.
+
+Community fuzzing templates (e.g., projectdiscovery/fuzzing-templates and reewardius/nuclei-fast-templates) supply rule-based injection templates for XSS, SQLi, SSRF, SSTI, LFI, and open redirects. Run them with rate limits after you already have a live host or URL list.
+
+```bash
+# Example: after katana or gau has produced URLs
+nuclei -l live_urls.txt -tags fuzzing-req -dast -t /path/to/fuzzing-templates/ -rl 50 -c 20
+```
+
+Why it works: the fuzzing section of a template injects payloads according to declared parts (query, header, body) without requiring prior parameter knowledge. When to use: low-noise reflection or injection checks on an already-scoped live list. Always run `nuclei -validate` on any template you add or modify.
+
+Sources:
+- https://github.com/projectdiscovery/nuclei-templates/releases/tag/v10.5.3
+- https://github.com/projectdiscovery/fuzzing-templates
+- https://github.com/reewardius/nuclei-fast-templates
+
+Related: [[Access-Control-Playbook|access control]]
+
+<!-- backlinks:auto-start -->
+
+## Backlinks
+
+- [[access-control-playbook\|Access Control Playbook]]
+- [[dorking-arsenal\|Dorking Arsenal]]
+- [[home\|Home]]
+- [[learning-path\|Learning Path]]
+- [[web3-smart-contract-playbook\|Web3 Smart Contract Playbook]]
+
+<!-- backlinks:auto-end -->

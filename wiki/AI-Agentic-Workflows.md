@@ -1,0 +1,126 @@
+---
+title: AI Agentic Workflows
+category: methodology
+tags:
+- ai
+- agentic
+- mcp
+- triage
+- workflow
+order: 50
+aliases:
+- agentic
+- ai-workflows
+---
+
+# AI Agentic Workflows
+
+How agentic CLIs and MCP servers fit a bug-bounty pipeline without replacing human judgment. See [[Tooling-2026]] for concrete tools and the validation skill for the triage gate.
+
+## Where agents help
+
+- Summarizing large `httpx` or `katana` output into prioritized lists
+- Drafting initial notes from public recon data
+- Suggesting next manual checks based on tech fingerprints
+- Formatting report skeletons after you have confirmed a finding
+
+## Where agents must not act alone
+
+- Deciding scope
+- Sending exploit payloads
+- Accessing data beyond a minimal proof-of-concept
+- Submitting reports
+
+## Safe prompt template (httpx triage)
+
+```
+You are assisting with authorized bug-bounty reconnaissance.
+
+Scope (do not expand): [paste program scope]
+Out of scope: [paste exclusions]
+
+Input: httpx output below (titles, tech, status).
+Task:
+1. Group hosts by technology.
+2. Flag hosts that look like admin, staging, API, or debug.
+3. Suggest 3 manual checks per group (no payloads).
+4. List anything that appears out of scope.
+
+Do not generate exploit code. Do not recommend actions outside the listed scope.
+If a host is ambiguous, mark it for human review.
+
+httpx output:
+[paste]
+```
+
+## Guardrails
+
+1. **Scope check first** — paste the current program scope into every session; reject suggestions that leave it.
+2. **Human-in-the-loop** — every agent recommendation is a hypothesis until you reproduce it.
+3. **Least privilege MCP** — grant only the tools required (e.g., read-only file access); never unrestricted shell or credentialed API access by default.
+4. **No autonomous exploitation** — agents may summarize or suggest; humans send requests and confirm impact.
+5. **Audit trail** — keep the prompt, the output, and your decision (accept/reject/modify).
+
+## MCP server notes
+
+An MCP server exposes tools to an agent. Common risks observed in 2025–2026 include tool-description poisoning (hidden instructions in tool metadata), token passthrough to downstream APIs, and missing object-level authorization. Prefer well-reviewed servers (e.g., scoped Nuclei or program-aware MCP), pin versions, review tool descriptions before connecting, and apply least-privilege. See public MCP security discussions (tool poisoning, DNS rebinding on local servers) for current failure modes. Always keep a human approval gate for any tool that sends traffic or modifies state.
+
+Related pages: [[Tooling-2026]], [[validation-skill]]
+
+## Autonomous Framework Notes (additive 2026)
+
+Google Threat Intelligence Group (November 2026) reported operational use of multi-agent frameworks (ARTEX, HexStrike AI and others) for reconnaissance and limited exploitation stages. Prefer deterministic pipelines with narrow LLM helpers (tag selection, false-positive filtering) over fully autonomous agents.
+
+MCP servers continue to surface OAuth Dynamic Client Registration issues that enable one-click account takeover when redirect-URI validation or consent is weak (Salt Labs, December 2026). See [[MCP-Security|MCP security playbook]] for the checklist.
+
+Related: [[Cloud-IAM-Playbook|cloud IAM]], [[Web3-Smart-Contract-Playbook|Web3 playbook]]
+
+
+## 2026 Platform AI Report Policies (additive)
+
+Stingrai’s July 2026 census of 53 published policies found zero that ban AI outright. All major platforms (HackerOne, Bugcrowd, Intigriti, YesWeHack) require the human researcher to verify accuracy, provide a working reproduction, and own the submission. Unverified AI-generated reports are closed or trigger conduct review.
+
+Pre-submit checklist that satisfies current policies:
+
+- Reproduce the finding yourself from a clean session.
+- Prove impact in the intended configuration (not only local).
+- State only observed impact; delete invented endpoints or details.
+- Disclose AI assistance when the program asks.
+- Severity matches demonstrated impact.
+
+Why it works: platforms penalize noise; the human gate keeps the report valid. When to use: any time an agent or LLM drafts steps, impact text, or a candidate finding.
+
+Sources:
+- https://xhack.io/blog/ai-bug-bounty-policy
+- https://xhack.io/blog/bug-bounty-methodology
+
+Related: [[Validation-Skill|validation]], [[AI-Chatbot-And-LLM-Surface|AI chatbot surface]]
+
+## Narrow LLM Helpers and Agent Skill Security (additive 2026)
+
+RedAmon (November 2026) documents injecting the LLM only in small, well-scoped doses inside an otherwise deterministic recon pipeline (extension planning, nuclei tag selection, false-positive filtering, WAF classification). The same target produces the same graph; the LLM replaces one brittle heuristic then returns control to the pipeline. Prefer this pattern over fully autonomous agents.
+
+Agent skill marketplaces (December 2026) showed that static scanners miss the majority of malicious skills; hybrid static + dynamic + LLM analysis raised detection F1 but still produced false positives. Before installing any third-party agent skill or MCP server, run it in a sandbox with decoy credentials.
+
+Why it works: narrow helpers keep the audit trail and reproducibility of a scripted pipeline while reducing manual triage of noisy output. When to use: after the deterministic phases (subfinder → httpx → katana) have finished and you need prioritization or tag selection.
+
+Sources:
+- https://www.redamon.org/docs/ai-in-the-recon-pipeline
+- https://adversa.ai/blog/top-agent-skill-security-resources-december-2026/
+
+Related: [[Access-Control-Playbook|access control]], [[MCP-Security|MCP security]]
+
+<!-- backlinks:auto-start -->
+
+## Backlinks
+
+- [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
+- [[cloud-iam-playbook\|Cloud IAM Playbook]]
+- [[home\|Home]]
+- [[learning-path\|Learning Path]]
+- [[mcp-security\|MCP Security]]
+- [[tooling-2026\|Tooling 2026]]
+- [[validation-skill\|Validation Skill]]
+- [[web3-smart-contract-playbook\|Web3 Smart Contract Playbook]]
+
+<!-- backlinks:auto-end -->
