@@ -46,12 +46,28 @@ Sources:
 
 Related: [[Access-Control-Playbook|access control]]
 
+
+## AI-Assisted Candidate Handling (additive 2026)
+
+When an agent or scanner produces a candidate:
+
+1. Treat the output as an unverified lead.
+2. Reproduce the exact behavior from a clean session with your own accounts.
+3. Confirm the asset and bug class are in scope.
+4. Capture only the minimal evidence needed.
+5. Run the seven questions; stop at the first no.
+
+Why it works: platforms now explicitly require human verification; AI drafts that skip this step are rejected. When to use: after any automated or agentic step and before report drafting.
+
+Related: [[AI-Agentic-Workflows|agentic workflows]], [[AI-Chatbot-And-LLM-Surface|AI chatbot surface]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
 - [[access-control-playbook\|Access Control Playbook]]
 - [[ai-agentic-workflows\|AI Agentic Workflows]]
+- [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
 - [[mcp-security\|MCP Security]]
 - [[web3-smart-contract-playbook\|Web3 Smart Contract Playbook]]
 

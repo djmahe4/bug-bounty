@@ -116,11 +116,17 @@ Source: https://raw.githubusercontent.com/su6osec/Bug-Bounty-Hunting-Methodology
 
 Related: [[Cloud-IAM-Playbook|cloud playbook]], [[MCP-Security|MCP security]], [[Access-Control-Playbook|access control]]
 
+
+## Related
+
+- [[AI-Chatbot-And-LLM-Surface|AI chatbot surface]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
 - [[access-control-playbook\|Access Control Playbook]]
+- [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
 - [[cloud-iam-playbook\|Cloud IAM Playbook]]
 - [[dorking-arsenal\|Dorking Arsenal]]
 - [[home\|Home]]

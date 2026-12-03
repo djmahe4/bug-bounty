@@ -114,6 +114,7 @@ Cloud storage and IAM leads often start from GitHub or Shodan hits; see [[Cloud-
 
 ## Backlinks
 
+- [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
 - [[home\|Home]]
 - [[recon-methodology\|Recon Methodology]]
 

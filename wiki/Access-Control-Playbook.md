@@ -52,6 +52,30 @@ cat all_urls.txt | grep -E '(id|user|account|order|report|comment)=[0-9a-fA-F-]{
 - [ ] No bulk scraping; stop at one or two records
 - [ ] Confirm the endpoint is in scope and not a known duplicate
 
+
+## Identity Matrix and BFLA Testing (additive 2026)
+
+Broken Function Level Authorization (BFLA / API5:2023) remains under-tested relative to horizontal IDOR. Build a small identity matrix before deep testing.
+
+| Perspective | Token | Expected on own object | Expected on foreign object | Expected on admin function |
+|-------------|---------|------------------------|----------------------------|----------------------------|
+| Anonymous   | none    | 401                    | 401                        | 401                        |
+| User A      | A       | 200                    | 403/404                    | 403                        |
+| User B      | B       | 200                    | 403/404                    | 403                        |
+| Admin       | admin   | 200                    | 200                        | 200                        |
+
+Why it works: vertical role checks and function-level gates are frequently missing on secondary endpoints (export, invite, billing, settings) even when object-level checks exist. When to use: after the basic horizontal IDOR matrix is complete and you have an admin or higher-privilege account (or a role-gated endpoint discovered via JS).
+
+```bash
+# Example: replay an admin-only action with a user token
+curl -s -X POST "https://app.target.example/api/admin/invite" \
+  -H "Authorization: Bearer <USER_A_TOKEN>" \
+  -H "Content-Type: application/json" \
+  -d '{"email":"attacker@example.com","role":"admin"}'
+```
+
+Related: [[AI-Chatbot-And-LLM-Surface|AI chatbot surface]]
+
 ## Pitfalls
 
 - Changing an ID that the server ignores (returns your own data anyway) is not an IDOR.
@@ -74,6 +98,7 @@ Related: [[Recon-Methodology|recon pipeline]], [[Nuclei-Templates|nuclei]], [[Va
 ## Backlinks
 
 - [[ai-agentic-workflows\|AI Agentic Workflows]]
+- [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
 - [[cloud-iam-playbook\|Cloud IAM Playbook]]
 - [[learning-path\|Learning Path]]
 - [[nuclei-templates\|Nuclei Templates]]

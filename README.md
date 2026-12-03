@@ -170,3 +170,12 @@ Additive wiki and skills generated from 2025–2026 public methodologies. Indexe
 - [MCP Security Skill](skills/mcp-security-skill.md) — operational review workflow before connecting servers
 - [Access Control Playbook](wiki/Access-Control-Playbook.md) — IDOR/BOLA testing matrix and 2026 disclosed patterns
 - [Access Control Skill](skills/access-control-skill.md) — operational two-account workflow for object-level authorization
+
+## 2026 Additions (auto-curated)
+- [AI Chatbot and LLM Attack Surface](wiki/AI-Chatbot-And-LLM-Surface.md) — practical checks for integrated AI assistants and cross-tenant leakage
+- [AI Chatbot Testing Skill](skills/ai-chatbot-testing-skill.md) — operational workflow for testing in-scope chatbots
+- Identity matrix and BFLA notes appended to Access-Control-Playbook
+- AWS re:Invent 2026 agent controls and IMDSv2 notes appended to Cloud-IAM-Playbook
+- 2026 platform AI report policies appended to AI-Agentic-Workflows
+- AI-assisted candidate handling appended to Validation-Skill
+- Immunefi volume and AI triage notes appended to Web3-Smart-Contract-Playbook

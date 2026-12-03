@@ -75,6 +75,27 @@ MCP servers continue to surface OAuth Dynamic Client Registration issues that en
 
 Related: [[Cloud-IAM-Playbook|cloud IAM]], [[Web3-Smart-Contract-Playbook|Web3 playbook]]
 
+
+## 2026 Platform AI Report Policies (additive)
+
+Stingrai’s July 2026 census of 53 published policies found zero that ban AI outright. All major platforms (HackerOne, Bugcrowd, Intigriti, YesWeHack) require the human researcher to verify accuracy, provide a working reproduction, and own the submission. Unverified AI-generated reports are closed or trigger conduct review.
+
+Pre-submit checklist that satisfies current policies:
+
+- Reproduce the finding yourself from a clean session.
+- Prove impact in the intended configuration (not only local).
+- State only observed impact; delete invented endpoints or details.
+- Disclose AI assistance when the program asks.
+- Severity matches demonstrated impact.
+
+Why it works: platforms penalize noise; the human gate keeps the report valid. When to use: any time an agent or LLM drafts steps, impact text, or a candidate finding.
+
+Sources:
+- https://xhack.io/blog/ai-bug-bounty-policy
+- https://xhack.io/blog/bug-bounty-methodology
+
+Related: [[Validation-Skill|validation]], [[AI-Chatbot-And-LLM-Surface|AI chatbot surface]]
+
 ## Narrow LLM Helpers and Agent Skill Security (additive 2026)
 
 RedAmon (November 2026) documents injecting the LLM only in small, well-scoped doses inside an otherwise deterministic recon pipeline (extension planning, nuclei tag selection, false-positive filtering, WAF classification). The same target produces the same graph; the LLM replaces one brittle heuristic then returns control to the pipeline. Prefer this pattern over fully autonomous agents.
@@ -93,11 +114,13 @@ Related: [[Access-Control-Playbook|access control]], [[MCP-Security|MCP security
 
 ## Backlinks
 
+- [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
 - [[cloud-iam-playbook\|Cloud IAM Playbook]]
 - [[home\|Home]]
 - [[learning-path\|Learning Path]]
 - [[mcp-security\|MCP Security]]
 - [[tooling-2026\|Tooling 2026]]
 - [[validation-skill\|Validation Skill]]
+- [[web3-smart-contract-playbook\|Web3 Smart Contract Playbook]]
 
 <!-- backlinks:auto-end -->

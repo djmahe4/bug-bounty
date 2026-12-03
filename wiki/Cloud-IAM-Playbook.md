@@ -55,6 +55,27 @@ aws iam list-attached-user-policies --user-name $(aws sts get-caller-identity --
 az role assignment list --assignee $(az account show --query user.name -o tsv)
 ```
 
+
+## AWS re:Invent 2026 Agent Controls and IMDSv2 Notes (additive)
+
+AWS re:Invent 2026 (November 2026) introduced preview services for agent identity (IAM for agents), credential brokering, and automated reasoning guardrails (Greenlight). When a target uses these, treat each agent as a distinct principal with its own role; shared roles across agents are a finding.
+
+IMDSv2 remains the primary control against metadata SSRF. Confirm hop limit and token requirement:
+
+```bash
+# From inside an instance (only if in scope and authorized)
+TOKEN=$(curl -s -X PUT "http://169.254.169.254/latest/api/token" -H "X-aws-ec2-metadata-token-ttl-seconds: 21600")
+curl -s -H "X-aws-ec2-metadata-token: $TOKEN" http://169.254.169.254/latest/meta-data/iam/security-credentials/
+```
+
+Why it works: many fleets still allow IMDSv1 or hop limits >1, enabling SSRF-to-credential chains. When to use: after confirming an SSRF or shell on a cloud workload and verifying the program permits metadata access.
+
+Sources:
+- https://builder.aws.com/content/3MuQvNJy9go55leywscapLBYl07/securing-ai-agents-on-aws-what-reinvent-changed-and-how-to-use-it
+- https://techearl.com/cloud-metadata-ssrf
+
+Related: [[AI-Agentic-Workflows|agentic workflows]], [[AI-Chatbot-And-LLM-Surface|AI chatbot surface]]
+
 ## Pitfalls
 
 - Metadata access without a prior in-scope SSRF or local foothold is out of scope on most programs.

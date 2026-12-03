@@ -45,6 +45,19 @@ High-signal classes from public methodologies:
 
 Deploy or interact with a forked mainnet, execute the attack transaction, assert the profit or state change, then revert. Never move real user funds.
 
+
+## Immunefi Volume and AI Triage Notes (additive 2026)
+
+Immunefi reported submissions rising from ~7 800 in 2024 to ~33 900 in the first eleven months of 2026, with much of the increase AI-assisted. Validated critical findings also rose (0.80 per active program in 2026 vs 0.43–0.55 earlier). Programs use AI-assisted first review followed by human reproduction of every PoC.
+
+Why it works: high volume is filtered before it reaches the project; a clean, reproducible PoC still gets through. When to use: when choosing which Immunefi program to invest time in and when preparing the submission.
+
+Sources:
+- https://www.comp.xyz/t/compound-x-immunefi-year-3-renewal/8316/4
+- https://immunefi.com/bug-bounty/
+
+Related: [[AI-Agentic-Workflows|agentic workflows]], [[Validation-Skill|validation]]
+
 ## Pitfalls
 
 - Most programs require a runnable PoC; narrative-only reports are rejected.
