@@ -72,6 +72,17 @@ Related: [[AI-Agentic-Workflows|agentic workflows]], [[Validation-Skill|validati
 
 Related: [[Nuclei-Templates|nuclei]], [[Validation-Skill|validation]], [[Learning-Path|learning path]]
 
+## AI as Lead Generator for Smart-Contract Hunting (additive 2026)
+
+Guardian Security (November 2026) notes that AI agents can map contracts, list fund-moving functions, draft attack sequences and scaffold Foundry handlers, but programs pay only for reproducible impact. Always run leads on a local fork; never against live contracts.
+
+Why it works: leads are cheap and numerous; a minimized Foundry sequence with realistic actors and priced impact still passes triage. When to use: after static analysis (Slither) has flagged candidates and before writing the final PoC.
+
+Sources:
+- https://guardian.security/blog/ai-web3-bug-bounty-hunting/
+
+Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

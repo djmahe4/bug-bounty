@@ -91,11 +91,24 @@ Related: [[AI-Agentic-Workflows|agentic workflows]], [[AI-Chatbot-And-LLM-Surfac
 
 Related: [[Recon-Methodology|recon pipeline]], [[AI-Agentic-Workflows|agentic workflows]], [[Tooling-2026|tooling]], [[Access-Control-Playbook|access control]]
 
+## Google Cloud Root-in-Cloud $250k Tier (additive 2026)
+
+Google Cloud VRP introduced a $250,000 “Root-in-Cloud” tier (announced October 2026) for research that demonstrates full administrative control (roles/owner or equivalent IAM control) over arbitrary projects or organizations with no prior access, no leaked credentials, and no user interaction. Proof is performed against a designated service account rather than live customer projects.
+
+Why it works: the program explicitly rewards architectural tenant-isolation bypasses that automated scanning rarely finds. When to use: only on programs that list the Google Cloud VRP and after confirming the exact proof-of-root criteria on the current MSRC/Google page.
+
+Sources:
+- https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-introducing-new-tier-for-google-cloud-vrp/
+- https://gbhackers.com/google-offers-250000-bug-bounty/
+
+Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
 - [[access-control-playbook\|Access Control Playbook]]
+- [[ai-agent-exposure-playbook\|AI Agent Exposure Playbook]]
 - [[ai-agentic-workflows\|AI Agentic Workflows]]
 - [[dorking-arsenal\|Dorking Arsenal]]
 - [[learning-path\|Learning Path]]

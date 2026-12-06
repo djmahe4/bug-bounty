@@ -25,6 +25,7 @@ This wiki is an additive, structured knowledge base for modern bug-bounty work (
 | Exploitation | [[Nuclei-Templates]] | Template anatomy and three complete examples |
 | Tooling | [[Tooling-2026]] | Install commands, examples, and source links |
 | Methodology | [[AI-Agentic-Workflows]] | MCP servers, agentic CLIs, and human-in-the-loop guardrails |
+| Recon | [[AI-Agent-Exposure-Playbook]] | Passive discovery of exposed AI agents and MCP servers |
 
 ## How to use this wiki
 

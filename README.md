@@ -179,3 +179,11 @@ Additive wiki and skills generated from 2025–2026 public methodologies. Indexe
 - 2026 platform AI report policies appended to AI-Agentic-Workflows
 - AI-assisted candidate handling appended to Validation-Skill
 - Immunefi volume and AI triage notes appended to Web3-Smart-Contract-Playbook
+
+## 2026 Additions (auto-curated)
+- [AI Agent Exposure Playbook](wiki/AI-Agent-Exposure-Playbook.md) — passive discovery and assessment of exposed AI agents and MCP servers
+- [AI Agent Exposure Skill](skills/ai-agent-exposure-skill.md) — operational workflow for in-scope agent and MCP discovery
+- Salt Labs one-click ATO and recent MCP incidents appended to MCP-Security
+- Google Cloud Root-in-Cloud $250k tier appended to Cloud-IAM-Playbook
+- Exposed AI agents notes appended to AI-Agentic-Workflows, Recon-Methodology and Web3 playbook
+

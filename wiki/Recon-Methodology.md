@@ -120,12 +120,27 @@ Related: [[Cloud-IAM-Playbook|cloud playbook]], [[MCP-Security|MCP security]], [
 ## Related
 
 - [[AI-Chatbot-And-LLM-Surface|AI chatbot surface]]
+- [[AI-Agent-Exposure-Playbook|AI agent exposure]]
+
+## AI Agent and MCP Discovery Signals (additive 2026)
+
+After standard live-host probing, filter for agent-related hostnames and cross-check certificate transparency. See [[AI-Agent-Exposure-Playbook|AI agent exposure playbook]] for the full checklist.
+
+```bash
+grep -iE 'agent|copilot|mcp|assistant|ai-' httpx.txt > agent_candidates.txt
+```
+
+Why it works: many exposed agents appear as ordinary subdomains or iframe embeds; the filter surfaces them for manual scope review. When to use: on programs that include AI features.
+
+Sources:
+- https://blog.lufsec.com/avishai-efrat-zenity-exposed-ai-agents/
 
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
 - [[access-control-playbook\|Access Control Playbook]]
+- [[ai-agent-exposure-playbook\|AI Agent Exposure Playbook]]
 - [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
 - [[cloud-iam-playbook\|Cloud IAM Playbook]]
 - [[dorking-arsenal\|Dorking Arsenal]]

@@ -63,10 +63,26 @@ def get_customer_by_id(customer_id: int) -> dict:
 
 Related: [[AI-Agentic-Workflows|agentic workflows]], [[Tooling-2026|tooling]], [[Validation-Skill|validation]]
 
+## Salt Labs One-Click ATO and Recent Incidents (additive 2026)
+
+Salt Labs (1 December 2026) showed that open Dynamic Client Registration combined with weak redirect-URI or consent checks on three major services allowed one-click account takeover of the connected MCP server. An attacker registers a client with an attacker-controlled redirect, sends a single link, and receives the authorization code.
+
+The Injection catalogue (December 2026) lists additional MCP-related issues including CVE-2026-144586 (LangBot symlink escape), CVE-2026-141488 (AIDB unauthenticated superuser SQL), and the MCP Inspector RCE (GHSA-6x67-4w4w-9f3w, October 2026).
+
+Why it works: registration is not the same as trust; every remote MCP must enforce strict redirect-URI matching and explicit consent. When to use: before connecting any third-party or newly discovered MCP server.
+
+Sources:
+- https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth
+- https://theinjection.dev/learn/mcp/
+- https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-6x67-4w4w-9f3w
+
+Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
+- [[ai-agent-exposure-playbook\|AI Agent Exposure Playbook]]
 - [[ai-agentic-workflows\|AI Agentic Workflows]]
 - [[learning-path\|Learning Path]]
 - [[nuclei-templates\|Nuclei Templates]]

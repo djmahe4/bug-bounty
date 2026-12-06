@@ -110,10 +110,24 @@ Sources:
 
 Related: [[Access-Control-Playbook|access control]], [[MCP-Security|MCP security]]
 
+## Exposed AI Agents as Attack Surface (additive 2026)
+
+Zenity Labs research presented at DEF CON Recon Village (2026) measured thousands of exposed AI agents reachable from the internet. Discovery often uses backlink/iframe-embed searches rather than active scanners. Microsoft Threat Intelligence (November 2026) observed the same class of agentic frameworks used by threat actors to locate and abuse exposed secrets on public GitHub.
+
+Prefer the dedicated playbook for operational steps: [[AI-Agent-Exposure-Playbook|AI agent exposure playbook]].
+
+Why it works: agents that are embedded or left unauthenticated become part of the external attack surface even when the operator did not intend them to be public. When to use: after passive subdomain enumeration when AI features are in scope.
+
+Sources:
+- https://blog.lufsec.com/avishai-efrat-zenity-exposed-ai-agents/
+
+Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
+- [[ai-agent-exposure-playbook\|AI Agent Exposure Playbook]]
 - [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
 - [[cloud-iam-playbook\|Cloud IAM Playbook]]
 - [[home\|Home]]

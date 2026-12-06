@@ -1,6 +1,6 @@
 {
   "broken": [],
-  "generated_at": "2026-12-03T22:42:13Z",
+  "generated_at": "2026-12-06T22:45:00Z",
   "orphans": [],
   "pages": {
     "access-control-playbook": {
@@ -30,9 +30,35 @@
       ],
       "title": "Access Control Playbook"
     },
+    "ai-agent-exposure-playbook": {
+      "category": "recon",
+      "in_links": [
+        "ai-agentic-workflows",
+        "cloud-iam-playbook",
+        "home",
+        "mcp-security",
+        "recon-methodology",
+        "web3-smart-contract-playbook"
+      ],
+      "out_links": [
+        "ai-agentic-workflows",
+        "cloud-iam-playbook",
+        "mcp-security",
+        "recon-methodology"
+      ],
+      "tags": [
+        "ai",
+        "agent",
+        "mcp",
+        "exposure",
+        "recon"
+      ],
+      "title": "AI Agent Exposure Playbook"
+    },
     "ai-agentic-workflows": {
       "category": "methodology",
       "in_links": [
+        "ai-agent-exposure-playbook",
         "ai-chatbot-and-llm-surface",
         "cloud-iam-playbook",
         "home",
@@ -44,6 +70,7 @@
       ],
       "out_links": [
         "access-control-playbook",
+        "ai-agent-exposure-playbook",
         "ai-chatbot-and-llm-surface",
         "cloud-iam-playbook",
         "mcp-security",
@@ -89,6 +116,7 @@
       "category": "exploitation",
       "in_links": [
         "access-control-playbook",
+        "ai-agent-exposure-playbook",
         "ai-agentic-workflows",
         "dorking-arsenal",
         "learning-path",
@@ -97,6 +125,7 @@
       ],
       "out_links": [
         "access-control-playbook",
+        "ai-agent-exposure-playbook",
         "ai-agentic-workflows",
         "ai-chatbot-and-llm-surface",
         "recon-methodology",
@@ -137,6 +166,7 @@
       "category": "meta",
       "in_links": [],
       "out_links": [
+        "ai-agent-exposure-playbook",
         "ai-agentic-workflows",
         "dorking-arsenal",
         "learning-path",
@@ -178,6 +208,7 @@
     "mcp-security": {
       "category": "methodology",
       "in_links": [
+        "ai-agent-exposure-playbook",
         "ai-agentic-workflows",
         "learning-path",
         "nuclei-templates",
@@ -185,6 +216,7 @@
         "tooling-2026"
       ],
       "out_links": [
+        "ai-agent-exposure-playbook",
         "ai-agentic-workflows",
         "tooling-2026",
         "validation-skill"
@@ -225,6 +257,7 @@
       "category": "recon",
       "in_links": [
         "access-control-playbook",
+        "ai-agent-exposure-playbook",
         "ai-chatbot-and-llm-surface",
         "cloud-iam-playbook",
         "dorking-arsenal",
@@ -236,6 +269,7 @@
       ],
       "out_links": [
         "access-control-playbook",
+        "ai-agent-exposure-playbook",
         "ai-chatbot-and-llm-surface",
         "cloud-iam-playbook",
         "dorking-arsenal",
@@ -309,6 +343,7 @@
         "tooling-2026"
       ],
       "out_links": [
+        "ai-agent-exposure-playbook",
         "ai-agentic-workflows",
         "learning-path",
         "nuclei-templates",
