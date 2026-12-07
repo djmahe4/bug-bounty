@@ -1,6 +1,6 @@
 {
   "broken": [],
-  "generated_at": "2026-12-06T22:45:00Z",
+  "generated_at": "2026-12-07T22:41:31Z",
   "orphans": [],
   "pages": {
     "access-control-playbook": {
@@ -64,6 +64,7 @@
         "home",
         "learning-path",
         "mcp-security",
+        "platform-rules-2026",
         "tooling-2026",
         "validation-skill",
         "web3-smart-contract-playbook"
@@ -74,6 +75,7 @@
         "ai-chatbot-and-llm-surface",
         "cloud-iam-playbook",
         "mcp-security",
+        "platform-rules-2026",
         "tooling-2026",
         "validation-skill",
         "web3-smart-contract-playbook"
@@ -242,6 +244,7 @@
       "out_links": [
         "access-control-playbook",
         "mcp-security",
+        "platform-rules-2026",
         "recon-methodology",
         "tooling-2026"
       ],
@@ -252,6 +255,26 @@
         "scanning"
       ],
       "title": "Nuclei Templates"
+    },
+    "platform-rules-2026": {
+      "category": "methodology",
+      "in_links": [
+        "ai-agentic-workflows",
+        "nuclei-templates",
+        "validation-skill"
+      ],
+      "out_links": [
+        "ai-agentic-workflows",
+        "validation-skill"
+      ],
+      "tags": [
+        "platforms",
+        "hackerone",
+        "bugcrowd",
+        "severity",
+        "validation"
+      ],
+      "title": "Platform Rules 2026"
     },
     "recon-methodology": {
       "category": "recon",
@@ -319,12 +342,14 @@
         "ai-agentic-workflows",
         "ai-chatbot-and-llm-surface",
         "mcp-security",
+        "platform-rules-2026",
         "web3-smart-contract-playbook"
       ],
       "out_links": [
         "access-control-playbook",
         "ai-agentic-workflows",
         "ai-chatbot-and-llm-surface",
+        "platform-rules-2026",
         "recon-methodology"
       ],
       "tags": [

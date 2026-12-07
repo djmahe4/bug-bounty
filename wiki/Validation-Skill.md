@@ -61,6 +61,10 @@ Why it works: platforms now explicitly require human verification; AI drafts tha
 
 Related: [[AI-Agentic-Workflows|agentic workflows]], [[AI-Chatbot-And-LLM-Surface|AI chatbot surface]]
 
+
+## Related
+- [[Platform-Rules-2026|platform rules]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
@@ -69,6 +73,7 @@ Related: [[AI-Agentic-Workflows|agentic workflows]], [[AI-Chatbot-And-LLM-Surfac
 - [[ai-agentic-workflows\|AI Agentic Workflows]]
 - [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
 - [[mcp-security\|MCP Security]]
+- [[platform-rules-2026\|Platform Rules 2026]]
 - [[web3-smart-contract-playbook\|Web3 Smart Contract Playbook]]
 
 <!-- backlinks:auto-end -->

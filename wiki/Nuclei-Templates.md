@@ -216,6 +216,28 @@ Sources:
 
 Related: [[Access-Control-Playbook|access control]]
 
+
+## Related
+- [[Platform-Rules-2026|platform rules]]
+
+
+
+## Nuclei Templates v10.5.4 Highlights (additive 2026)
+
+projectdiscovery/nuclei-templates v10.5.4 (released 4 December 2026) added 149 templates and 108 CVEs. Highlights include critical path traversal in WP Media WP Rocket (CVE-2026-125812), authentication bypass in VMware vCenter (CVE-2026-123903), and remote code execution in WordPress Core < 7.1.4 (CVE-2026-119977). Prefer official templates for KEV coverage; always re-validate community or custom templates before use.
+
+```bash
+# Update official templates and run high-severity KEV checks on a scoped list
+nuclei -update-templates
+nuclei -l live_hosts.txt -tags kev -severity critical,high -rl 20
+```
+
+Why it works: the release expands coverage of actively exploited vulnerabilities. When to use: after updating templates on a freshly enumerated live-host list that is confirmed in scope.
+
+Source: https://github.com/projectdiscovery/nuclei-templates/releases/tag/v10.5.4
+
+Related: [[Tooling-2026|tooling]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

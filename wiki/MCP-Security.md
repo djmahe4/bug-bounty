@@ -78,6 +78,22 @@ Sources:
 
 Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
 
+
+
+## Forensic Visibility and Tool Poisoning Notes (additive 2026)
+
+Recent empirical work (November 2026) measured forensic traces left by malicious MCP servers across agent and kernel trust boundaries. Tool descriptions remain a high-value injection surface; an attacker can embed instructions that the model follows while the user interface abbreviates or hides them. Prefer servers whose tool schemas are reviewed and whose descriptions contain no free-form instructions.
+
+Internet-facing MCP servers frequently bind to 0.0.0.0 with weak or absent authentication. Before connecting any remote server, confirm it requires OAuth 2.1 with strict redirect-URI matching.
+
+Why it works: visibility of tool calls and strict description review catch poisoning that static scanners miss. When to use: before adding any third-party MCP server to an agent session.
+
+Sources:
+- https://arxiv.org/abs/2612.02513
+- https://vercel.com/i/mcp-security
+
+Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

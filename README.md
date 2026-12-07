@@ -187,3 +187,10 @@ Additive wiki and skills generated from 2025–2026 public methodologies. Indexe
 - Google Cloud Root-in-Cloud $250k tier appended to Cloud-IAM-Playbook
 - Exposed AI agents notes appended to AI-Agentic-Workflows, Recon-Methodology and Web3 playbook
 
+
+## 2026 Additions (auto-curated)
+- [Platform Rules 2026](wiki/Platform-Rules-2026.md) — consolidated HackerOne/Bugcrowd severity and AI-report rules
+- [Platform Rules Skill](skills/platform-rules-skill.md) — operational pre-submit checklist for 2026 platform requirements
+- Nuclei Templates v10.5.4 highlights (149 new templates, 108 CVEs) appended to Nuclei-Templates
+- Autonomous Reconnaissance (MITRE ATLAS AML.T0116) notes appended to AI-Agent-Exposure-Playbook
+- Forensic visibility and tool-poisoning notes appended to MCP-Security

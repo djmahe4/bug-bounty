@@ -123,6 +123,10 @@ Sources:
 
 Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
 
+
+## Related
+- [[Platform-Rules-2026|platform rules]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
@@ -133,6 +137,7 @@ Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
 - [[home\|Home]]
 - [[learning-path\|Learning Path]]
 - [[mcp-security\|MCP Security]]
+- [[platform-rules-2026\|Platform Rules 2026]]
 - [[tooling-2026\|Tooling 2026]]
 - [[validation-skill\|Validation Skill]]
 - [[web3-smart-contract-playbook\|Web3 Smart Contract Playbook]]

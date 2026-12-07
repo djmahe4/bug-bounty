@@ -53,6 +53,20 @@ Why it works: many agents are embedded without the operator realizing they are r
 
 Related: [[AI-Agentic-Workflows|agentic workflows]], [[MCP-Security|MCP security]], [[Recon-Methodology|recon pipeline]], [[Cloud-IAM-Playbook|cloud playbook]]
 
+
+
+## Autonomous Reconnaissance (MITRE ATLAS AML.T0116) (additive 2026)
+
+MITRE ATLAS (v2026.09/10) includes Autonomous Reconnaissance (AML.T0116) under the Reconnaissance tactic. It describes agents that recursively decide the next query from previous results, compressing mapping time. Case studies include multi-agent frameworks mapping government portals by decompiling JavaScript and extracting API endpoints and OAuth configuration before any login.
+
+Why it works: the technique turns public front-end assets into an identity and capability map without active scanning of the target. When to use: when reviewing programs that ship AI agents or when public research shows exposed agent UIs for the organization.
+
+Sources:
+- https://nhimg.org/mitre-atlas-aml-t0116-autonomous-reconnaissance-guide
+- https://blog.lufsec.com/avishai-efrat-zenity-exposed-ai-agents/
+
+Related: [[AI-Agentic-Workflows|agentic workflows]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
