@@ -1,0 +1,60 @@
+---
+title: Platform Rules 2026
+category: methodology
+tags:
+- platforms
+- hackerone
+- bugcrowd
+- severity
+- validation
+order: 56
+---
+
+# Platform Rules 2026
+
+Purpose: Consolidated 2026 platform changes that affect report validity, severity scoring, and AI-assisted submissions. Use this page before every submission.
+
+## Key Rules
+
+### HackerOne
+- Severity becomes a required field on bug-bounty, VDP, and challenge programs from 21 September 2026 (programs may opt out).
+- Supports custom CVSS 3.0, standard CVSS 3.1, and CVSS 4.0.
+- Reputation starts at 100; invalid or spam reports reduce it and can limit submission rate or private invitations.
+
+### Bugcrowd
+- March 2026 rules place accounts with repeated invalid reports under review.
+- Ten consecutive invalid reports can trigger a 30-day suspension if submissions appear automated or unvalidated.
+- Ten total invalid reports require identity verification before further submissions.
+- CVSS 4.0 support added April 2026.
+
+### Common AI Policy
+No major platform bans AI assistance outright. All require the human researcher to verify accuracy, provide a working reproduction, and own the submission. Unverified AI-generated reports are closed or trigger conduct review.
+
+## Pre-Submit Checklist
+
+1. Reproduce the finding yourself from a clean session.
+2. Confirm asset and bug class are in scope.
+3. State only observed impact; do not invent endpoints or details.
+4. Select severity that matches demonstrated impact (required on many HackerOne programs).
+5. Disclose AI assistance when the program asks.
+6. Redact tokens and PII; keep the PoC minimal.
+
+Why it works: platforms now attach penalties to unvalidated or AI-only submissions. When to use: immediately before drafting or submitting any report.
+
+## Sources
+
+- https://xhack.io/blog/bug-bounty-methodology
+- https://xhack.io/blog/bug-bounty-platforms-compared
+- https://abhihackz.com/blog/bug-bounty-2026-playbook
+
+Related: [[Validation-Skill|validation]], [[AI-Agentic-Workflows|agentic workflows]]
+
+<!-- backlinks:auto-start -->
+
+## Backlinks
+
+- [[ai-agentic-workflows\|AI Agentic Workflows]]
+- [[nuclei-templates\|Nuclei Templates]]
+- [[validation-skill\|Validation Skill]]
+
+<!-- backlinks:auto-end -->
