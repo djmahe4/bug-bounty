@@ -127,12 +127,17 @@ Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
 ## Related
 - [[Platform-Rules-2026|platform rules]]
 
+## Related
+
+[[AI-Report-Hygiene-2026|AI report hygiene]] — hygiene rules that keep AI-assisted workflows valid.
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
 - [[ai-agent-exposure-playbook\|AI Agent Exposure Playbook]]
 - [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
+- [[ai-report-hygiene-2026\|AI Report Hygiene 2026]]
 - [[cloud-iam-playbook\|Cloud IAM Playbook]]
 - [[home\|Home]]
 - [[learning-path\|Learning Path]]

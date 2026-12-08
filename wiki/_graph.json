@@ -1,6 +1,6 @@
 {
   "broken": [],
-  "generated_at": "2026-12-07T22:41:31Z",
+  "generated_at": "2026-12-08T22:46:01Z",
   "orphans": [],
   "pages": {
     "access-control-playbook": {
@@ -60,6 +60,7 @@
       "in_links": [
         "ai-agent-exposure-playbook",
         "ai-chatbot-and-llm-surface",
+        "ai-report-hygiene-2026",
         "cloud-iam-playbook",
         "home",
         "learning-path",
@@ -73,6 +74,7 @@
         "access-control-playbook",
         "ai-agent-exposure-playbook",
         "ai-chatbot-and-llm-surface",
+        "ai-report-hygiene-2026",
         "cloud-iam-playbook",
         "mcp-security",
         "platform-rules-2026",
@@ -113,6 +115,27 @@
         "rag"
       ],
       "title": "AI Chatbot and LLM Attack Surface"
+    },
+    "ai-report-hygiene-2026": {
+      "category": "methodology",
+      "in_links": [
+        "ai-agentic-workflows",
+        "platform-rules-2026",
+        "validation-skill"
+      ],
+      "out_links": [
+        "ai-agentic-workflows",
+        "platform-rules-2026",
+        "validation-skill"
+      ],
+      "tags": [
+        "ai",
+        "reporting",
+        "validation",
+        "platforms",
+        "hygiene"
+      ],
+      "title": "AI Report Hygiene 2026"
     },
     "cloud-iam-playbook": {
       "category": "exploitation",
@@ -260,11 +283,13 @@
       "category": "methodology",
       "in_links": [
         "ai-agentic-workflows",
+        "ai-report-hygiene-2026",
         "nuclei-templates",
         "validation-skill"
       ],
       "out_links": [
         "ai-agentic-workflows",
+        "ai-report-hygiene-2026",
         "validation-skill"
       ],
       "tags": [
@@ -341,6 +366,7 @@
         "access-control-playbook",
         "ai-agentic-workflows",
         "ai-chatbot-and-llm-surface",
+        "ai-report-hygiene-2026",
         "mcp-security",
         "platform-rules-2026",
         "web3-smart-contract-playbook"
@@ -349,6 +375,7 @@
         "access-control-playbook",
         "ai-agentic-workflows",
         "ai-chatbot-and-llm-surface",
+        "ai-report-hygiene-2026",
         "platform-rules-2026",
         "recon-methodology"
       ],

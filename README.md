@@ -194,3 +194,7 @@ Additive wiki and skills generated from 2025–2026 public methodologies. Indexe
 - Nuclei Templates v10.5.4 highlights (149 new templates, 108 CVEs) appended to Nuclei-Templates
 - Autonomous Reconnaissance (MITRE ATLAS AML.T0116) notes appended to AI-Agent-Exposure-Playbook
 - Forensic visibility and tool-poisoning notes appended to MCP-Security
+
+## 2026 Additions (auto-curated)
+- [AI Report Hygiene 2026](wiki/AI-Report-Hygiene-2026.md) — verification, disclosure template, and checklist for AI-assisted reports that survive platform triage
+- [AI Report Hygiene Skill](skills/ai-report-hygiene-skill.md) — operational pre-submit workflow for AI-assisted findings

@@ -47,13 +47,14 @@ Why it works: platforms now attach penalties to unvalidated or AI-only submissio
 - https://xhack.io/blog/bug-bounty-platforms-compared
 - https://abhihackz.com/blog/bug-bounty-2026-playbook
 
-Related: [[Validation-Skill|validation]], [[AI-Agentic-Workflows|agentic workflows]]
+Related: [[Validation-Skill|validation]], [[AI-Agentic-Workflows|agentic workflows]], [[AI-Report-Hygiene-2026|AI report hygiene]]
 
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
 - [[ai-agentic-workflows\|AI Agentic Workflows]]
+- [[ai-report-hygiene-2026\|AI Report Hygiene 2026]]
 - [[nuclei-templates\|Nuclei Templates]]
 - [[validation-skill\|Validation Skill]]
 

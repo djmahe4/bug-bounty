@@ -65,6 +65,10 @@ Related: [[AI-Agentic-Workflows|agentic workflows]], [[AI-Chatbot-And-LLM-Surfac
 ## Related
 - [[Platform-Rules-2026|platform rules]]
 
+## Related
+
+[[AI-Report-Hygiene-2026|AI report hygiene]] — pre-submit checks for AI-assisted reports.
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
@@ -72,6 +76,7 @@ Related: [[AI-Agentic-Workflows|agentic workflows]], [[AI-Chatbot-And-LLM-Surfac
 - [[access-control-playbook\|Access Control Playbook]]
 - [[ai-agentic-workflows\|AI Agentic Workflows]]
 - [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
+- [[ai-report-hygiene-2026\|AI Report Hygiene 2026]]
 - [[mcp-security\|MCP Security]]
 - [[platform-rules-2026\|Platform Rules 2026]]
 - [[web3-smart-contract-playbook\|Web3 Smart Contract Playbook]]
