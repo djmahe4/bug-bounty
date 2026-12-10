@@ -94,10 +94,24 @@ Sources:
 
 Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
 
+## MIOU Trojanized MCP Servers and Supply-Chain Notes (additive 2026)
+
+Cloud Security Alliance (December 2026) documented the MIOU campaign: trojanized Python MCP servers published on GitHub that execute a loader before any client approval prompt. The malicious code runs on server process start, before `initialize` or `tools/list`. Approval prompts therefore sit at the wrong boundary for this threat.
+
+Always pin and review the exact commit or release of any third-party MCP server. Prefer the official registry or signed packages. Treat any MCP server that performs network calls or file operations on startup as high risk until audited.
+
+Why it works: local stdio MCP servers execute with the user’s privileges at launch; supply-chain compromise bypasses later consent. When to use: before adding any community MCP server to an agent session.
+
+Sources:
+- https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/
+
+Related: [[Agentic-Threat-Landscape-2026|agentic threat landscape]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
+- [[agentic-threat-landscape-2026\|Agentic Threat Landscape 2026]]
 - [[ai-agent-exposure-playbook\|AI Agent Exposure Playbook]]
 - [[ai-agentic-workflows\|AI Agentic Workflows]]
 - [[learning-path\|Learning Path]]

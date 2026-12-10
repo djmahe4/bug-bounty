@@ -67,10 +67,28 @@ Sources:
 
 Related: [[AI-Agentic-Workflows|agentic workflows]]
 
+## Iframe and Backlink Discovery Refinement (additive 2026)
+
+Zenity Labs researchers (DEF CON Recon Village 2026) demonstrated that many exposed agents are embedded as iframes. A public backlink search for the agent service domain or known iframe patterns surfaces live hosts without active scanning of the target.
+
+```bash
+# After identifying a candidate agent domain, search public backlink data
+# or simply grep page sources for iframe src containing the agent hostname
+curl -sL https://example.com | grep -i 'iframe.*agent\|iframe.*mcp'
+```
+
+Why it works: the embed creates a public link graph that marketers already index; the same graph reveals agents the operator did not realize were reachable. When to use: after passive hostname filtering, before any active probe.
+
+Sources:
+- https://blog.lufsec.com/avishai-efrat-zenity-exposed-ai-agents/
+
+Related: [[Agentic-Threat-Landscape-2026|agentic threat landscape]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
+- [[agentic-threat-landscape-2026\|Agentic Threat Landscape 2026]]
 - [[ai-agentic-workflows\|AI Agentic Workflows]]
 - [[cloud-iam-playbook\|Cloud IAM Playbook]]
 - [[home\|Home]]

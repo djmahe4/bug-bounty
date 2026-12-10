@@ -238,6 +238,17 @@ Source: https://github.com/projectdiscovery/nuclei-templates/releases/tag/v10.5.
 
 Related: [[Tooling-2026|tooling]]
 
+## Condition-Based Templates (additive 2026)
+
+Version-only checks miss cases where the vulnerable path is not web-accessible or a deny rule already protects the asset. Condition-based templates use `req-condition: true`, extractors, and DSL matchers to combine version ranges with status codes from multiple paths. See the full pattern and starter in [[Nuclei-Condition-Templates|condition templates]].
+
+Why it works: it reports only when both the version is affected and the required condition is present, reducing false positives that platforms close. When to use: for new CVEs whose exploitability depends on a reachable path or configuration.
+
+Sources:
+- https://blog.cyberdesserts.com/write-nuclei-templates/
+
+Related: [[Nuclei-Condition-Templates|condition templates]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
@@ -246,6 +257,7 @@ Related: [[Tooling-2026|tooling]]
 - [[dorking-arsenal\|Dorking Arsenal]]
 - [[home\|Home]]
 - [[learning-path\|Learning Path]]
+- [[nuclei-condition-templates\|Nuclei Condition Templates]]
 - [[web3-smart-contract-playbook\|Web3 Smart Contract Playbook]]
 
 <!-- backlinks:auto-end -->

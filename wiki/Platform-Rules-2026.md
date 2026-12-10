@@ -49,11 +49,24 @@ Why it works: platforms now attach penalties to unvalidated or AI-only submissio
 
 Related: [[Validation-Skill|validation]], [[AI-Agentic-Workflows|agentic workflows]], [[AI-Report-Hygiene-2026|AI report hygiene]]
 
+## Severity Required and AI-Assisted Report Rules (additive 2026)
+
+HackerOne documentation indicates severity becomes a required field on bug-bounty, VDP, and challenge programs from 21 September 2026 (programs may opt out). Researchers remain fully responsible for accuracy; AI tools are permitted for learning, recon, discovery, and report improvement but must not operate fully autonomously. Unverified or hallucinated claims are closed as not applicable and can trigger conduct review.
+
+Curl’s VDP changed in October 2026: only HIGH and CRITICAL issues remain private on HackerOne; LOW and MEDIUM must be submitted as public GitHub issues.
+
+Why it works: platforms now penalize volume of unvalidated AI-generated reports. When to use: before every submission that used any AI assistance.
+
+Sources:
+- https://xhack.io/blog/ai-bug-bounty-policy
+- https://daniel.haxx.se/blog/2026/10/20/do-minor-curl-vulnerabilities-in-the-open/
+
+Related: [[AI-Report-Hygiene-2026|AI report hygiene]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
-- [[ai-agentic-workflows\|AI Agentic Workflows]]
 - [[ai-report-hygiene-2026\|AI Report Hygiene 2026]]
 - [[nuclei-templates\|Nuclei Templates]]
 - [[validation-skill\|Validation Skill]]

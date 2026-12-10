@@ -116,11 +116,11 @@ Source: https://raw.githubusercontent.com/su6osec/Bug-Bounty-Hunting-Methodology
 
 Related: [[Cloud-IAM-Playbook|cloud playbook]], [[MCP-Security|MCP security]], [[Access-Control-Playbook|access control]]
 
-
 ## Related
 
 - [[AI-Chatbot-And-LLM-Surface|AI chatbot surface]]
 - [[AI-Agent-Exposure-Playbook|AI agent exposure]]
+- [[Agentic-Threat-Landscape-2026|agentic threat landscape]]
 
 ## AI Agent and MCP Discovery Signals (additive 2026)
 
@@ -140,6 +140,7 @@ Sources:
 ## Backlinks
 
 - [[access-control-playbook\|Access Control Playbook]]
+- [[agentic-threat-landscape-2026\|Agentic Threat Landscape 2026]]
 - [[ai-agent-exposure-playbook\|AI Agent Exposure Playbook]]
 - [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
 - [[cloud-iam-playbook\|Cloud IAM Playbook]]

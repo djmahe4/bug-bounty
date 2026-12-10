@@ -198,3 +198,15 @@ Additive wiki and skills generated from 2025–2026 public methodologies. Indexe
 ## 2026 Additions (auto-curated)
 - [AI Report Hygiene 2026](wiki/AI-Report-Hygiene-2026.md) — verification, disclosure template, and checklist for AI-assisted reports that survive platform triage
 - [AI Report Hygiene Skill](skills/ai-report-hygiene-skill.md) — operational pre-submit workflow for AI-assisted findings
+
+## 2026 Additions (auto-curated)
+- [Agentic Threat Landscape 2026](wiki/Agentic-Threat-Landscape-2026.md) — ARTEX, GTIG autonomous recon, and discovery signals for bug-bounty hunters
+- [Agentic Threat Awareness Skill](skills/agentic-threat-skill.md) — operational workflow for spotting exposed agents and MCP surfaces
+- [Nuclei Condition Templates](wiki/Nuclei-Condition-Templates.md) — starter pattern for condition-based (not version-only) Nuclei checks
+- [Nuclei Condition Templates Skill](skills/nuclei-condition-templates-skill.md) — workflow to write and lab-validate condition templates
+- Iframe/backlink discovery refinement appended to AI-Agent-Exposure-Playbook
+- MIOU supply-chain notes appended to MCP-Security
+- Condition-based template notes and v10.5.4 cross-reference appended to Nuclei-Templates
+- Severity-required and AI-policy updates appended to Platform-Rules-2026
+- ARTEX/GTIG notes appended to AI-Agentic-Workflows
+

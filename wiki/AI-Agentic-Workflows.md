@@ -123,18 +123,23 @@ Sources:
 
 Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
 
+## Agentic Offensive Frameworks and ARTEX (additive 2026)
 
-## Related
-- [[Platform-Rules-2026|platform rules]]
+In 2026 the FBI and GTIG documented the first widespread use of multi-agent frameworks (ARTEX and similar) for autonomous reconnaissance and exploitation. These frameworks lower the time from targeting to privileged access and make exposed agents and MCP servers higher-value targets. See [[Agentic-Threat-Landscape-2026|agentic threat landscape]] for the operational summary and discovery checklist.
 
-## Related
+Why it works: understanding the techniques adversaries now automate helps hunters prioritize the same surfaces (unauthenticated agents, open DCR, iframe embeds) before they are abused. When to use: on any program that includes AI or agent features.
 
-[[AI-Report-Hygiene-2026|AI report hygiene]] — hygiene rules that keep AI-assisted workflows valid.
+Sources:
+- https://enclave.ai/learn/artex
+- https://www.tlctc.net/tlctc-gtig-agentic-threshold-2026.html
+
+Related: [[Agentic-Threat-Landscape-2026|agentic threat landscape]]
 
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
+- [[agentic-threat-landscape-2026\|Agentic Threat Landscape 2026]]
 - [[ai-agent-exposure-playbook\|AI Agent Exposure Playbook]]
 - [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
 - [[ai-report-hygiene-2026\|AI Report Hygiene 2026]]

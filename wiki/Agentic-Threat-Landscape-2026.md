@@ -1,0 +1,76 @@
+---
+title: Agentic Threat Landscape 2026
+category: methodology
+tags:
+- agentic
+- artex
+- threat-intel
+- recon
+- mitre-atlas
+order: 35
+---
+
+# Agentic Threat Landscape 2026
+
+Purpose: Give bug-bounty researchers a concise, operational view of how agentic offensive frameworks (especially ARTEX) and autonomous reconnaissance changed the 2026 threat surface. Understanding these shifts helps prioritize exposed AI agents, MCP servers, and high-value recon signals that adversaries now find in minutes rather than days.
+
+## What changed in 2026
+
+Google Threat Intelligence Group (GTIG) reported in November 2026 the first observed cases of threat actors using LLM frameworks to discover and exploit vulnerabilities with no human in the loop. MITRE ATLAS added techniques such as Autonomous Reconnaissance (AML.T0116). The FBI issued FLASH-20261113-001 on the ARTEX framework, noting malicious use since at least August 2026 and cases that reached privileged access in under three hours.
+
+ARTEX is a multi-agent Go-based orchestrator that turns natural-language goals into sequences of standard tools (nmap, nuclei, sqlmap, etc.). Its original repository was taken down in October 2026 after rapid adoption, but forks, archives, and a commercial variant remain widely available. Researchers observed more than 1,600 publicly exposed ARTEX consoles.
+
+Why it matters for hunters: the same agentic recon patterns that accelerate adversaries also leave detectable traces (iframe embeds, MCP OAuth endpoints, agent-related hostnames, unusual tool-chaining in logs). Programs with AI features are now higher-priority targets for both defensive validation and offensive discovery.
+
+## Workflow for hunters
+
+1. After normal recon ([[Recon-Methodology]]), filter live hosts for agent/MCP signals:
+
+```bash
+grep -iE 'agent|copilot|mcp|assistant|ai-|iframe' httpx.txt > agent_candidates.txt
+```
+
+2. Check certificate transparency and GitHub org for MCP or agent-related repositories.
+
+3. For candidate hosts, review robots.txt, sitemap, and page source for iframe embeds pointing at agent endpoints (the backlink-search technique used by Zenity Labs researchers).
+
+4. Cross-reference with known MCP OAuth registration endpoints and dynamic client registration (DCR) surfaces; see [[MCP-Security]].
+
+5. Document any unauthenticated agent tools or excessive agency before testing impact (stay in scope).
+
+## Checklist — Agentic exposure signals
+
+- [ ] Hostnames or paths containing agent, mcp, copilot, assistant, or ai-
+- [ ] iframe embeds of third-party agent services
+- [ ] Exposed MCP tools/list or OAuth registration endpoints
+- [ ] Public ARTEX-style consoles or similar multi-agent dashboards
+- [ ] Certificate transparency entries for agent subdomains
+- [ ] GitHub repositories mentioning MCP servers or agent skills tied to the organization
+
+## Pitfalls
+
+- Treating every “AI” subdomain as in-scope; confirm against the program’s asset list.
+- Active probing of agent endpoints without explicit scope permission (many programs restrict automated or AI-assisted testing).
+- Assuming absence of ARTEX-style tooling means low risk; the underlying recon techniques (asset search, nuclei, etc.) are unchanged and widely available.
+- Over-reporting low-confidence agent discoveries without a clear impact or reproducible proof.
+
+## Sources
+
+- https://blog.lufsec.com/avishai-efrat-zenity-exposed-ai-agents/
+- https://www.tlctc.net/tlctc-gtig-agentic-threshold-2026.html
+- https://enclave.ai/learn/artex
+- FBI FLASH-20261113-001 (public summaries, November 2026)
+
+Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]], [[AI-Agentic-Workflows|agentic workflows]], [[MCP-Security|MCP security]], [[Recon-Methodology|recon methodology]]
+
+<!-- backlinks:auto-start -->
+
+## Backlinks
+
+- [[ai-agent-exposure-playbook\|AI Agent Exposure Playbook]]
+- [[ai-agentic-workflows\|AI Agentic Workflows]]
+- [[mcp-security\|MCP Security]]
+- [[recon-methodology\|Recon Methodology]]
+- [[tooling-2026\|Tooling 2026]]
+
+<!-- backlinks:auto-end -->

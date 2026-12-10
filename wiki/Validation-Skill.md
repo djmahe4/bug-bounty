@@ -78,6 +78,7 @@ Related: [[AI-Agentic-Workflows|agentic workflows]], [[AI-Chatbot-And-LLM-Surfac
 - [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
 - [[ai-report-hygiene-2026\|AI Report Hygiene 2026]]
 - [[mcp-security\|MCP Security]]
+- [[nuclei-condition-templates\|Nuclei Condition Templates]]
 - [[platform-rules-2026\|Platform Rules 2026]]
 - [[web3-smart-contract-playbook\|Web3 Smart Contract Playbook]]
 

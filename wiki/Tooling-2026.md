@@ -41,6 +41,8 @@ Related pages: [[AI-Agentic-Workflows]], [[Recon-Methodology]]
 
 See [[Cloud-IAM-Playbook|cloud IAM playbook]] for metadata and storage checks, [[MCP-Security|MCP security]] for server review, and [[Web3-Smart-Contract-Playbook|Web3 playbook]] for smart-contract tooling (Slither, Foundry).
 
+Also see [[Nuclei-Condition-Templates|condition templates]] for writing higher-confidence Nuclei checks and [[Agentic-Threat-Landscape-2026|agentic threat landscape]] for 2026 framework awareness.
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
@@ -50,6 +52,7 @@ See [[Cloud-IAM-Playbook|cloud IAM playbook]] for metadata and storage checks, [
 - [[home\|Home]]
 - [[learning-path\|Learning Path]]
 - [[mcp-security\|MCP Security]]
+- [[nuclei-condition-templates\|Nuclei Condition Templates]]
 - [[nuclei-templates\|Nuclei Templates]]
 - [[recon-methodology\|Recon Methodology]]
 
