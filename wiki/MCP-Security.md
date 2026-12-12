@@ -107,6 +107,21 @@ Sources:
 
 Related: [[Agentic-Threat-Landscape-2026|agentic threat landscape]]
 
+## Reference Server Patches v2.8.0 (additive 2026)
+
+On 11 December 2026 the official MCP reference servers released v2.8.0, patching a decompression resource-exhaustion flaw in mcp-server-fetch (GHSA-hv7x-73r7-c6pf), completing a filesystem read-only TOCTOU bypass, and changing the Git server to follow Git's own safe.directory trust model (removing prior hardening). Explicitly pin:
+
+- mcp-server-fetch and mcp-server-git to 2026.12.11 (PyPI)
+- @modelcontextprotocol/server-filesystem to 2.4.3 (install explicitly; date-based npm versions rank higher but are older)
+
+Why it works: reference servers are widely adopted; unpinned "latest" leaves known flaws. When to use: before connecting any official or community MCP server that performs fetch, file, or Git operations.
+
+Sources:
+- https://dev.to/sh20raj/your-mcp-servers-had-another-security-hole-this-week-heres-the-10-minute-audit-57la
+- https://github.com/modelcontextprotocol/servers
+
+Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

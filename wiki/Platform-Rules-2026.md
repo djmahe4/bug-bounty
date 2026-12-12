@@ -63,6 +63,18 @@ Sources:
 
 Related: [[AI-Report-Hygiene-2026|AI report hygiene]]
 
+## Bugcrowd Signal Quality Score (additive 2026)
+
+Bugcrowd introduced Signal in December 2026: a private 0–100 score that measures research quality by impact rather than volume. Valid findings (Resolved or Unresolved) add signal, scaled by severity (higher severity adds more). Informational reports add a small amount. Not Applicable, Not Reproducible, and Out of Scope add noise (Out of Scope adds the most). Duplicates add nothing unless they are also noise. Everyone starts at 50. Signal drives throttling on Managed Bug Bounty programs: a score of 50 or below (with sufficient recent submissions) caps submissions at 6 per 7 days.
+
+Why it works: platforms now reward depth and impact over volume of unvalidated reports. When to use: monitor your Signal before submitting batches of reports, and prefer high-impact validated findings.
+
+Sources:
+- https://www.bugcrowd.com/blog/introducing-signal-protect-triage-speed-and-reward-quality-research/
+- https://docs.bugcrowd.com/researchers/managing-account/performance-metrics/signal/
+
+Related: [[AI-Report-Hygiene-2026|AI report hygiene]], [[Validation-Skill|validation]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

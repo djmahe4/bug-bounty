@@ -210,3 +210,8 @@ Additive wiki and skills generated from 2025–2026 public methodologies. Indexe
 - Severity-required and AI-policy updates appended to Platform-Rules-2026
 - ARTEX/GTIG notes appended to AI-Agentic-Workflows
 
+## 2026 Additions (auto-curated)
+- Bugcrowd Signal quality score (December 2026) appended to Platform-Rules-2026 — private 0–100 impact-weighted score that drives submission throttling
+- MCP reference server v2.8.0 patches (fetch decompression, filesystem TOCTOU, Git trust model) appended to MCP-Security
+
+
