@@ -103,6 +103,23 @@ Sources:
 
 Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
 
+## CDN Media URL Authentication Gaps (additive 2026)
+
+Public write-ups from December 2026 note that CDN-hosted media URLs (e.g., `/service_FR_01-01-2025_12-00-00.mp4`) sometimes lack authentication even when the application itself requires login. A simple HEAD or GET against the direct media path can return 200 with the content if the CDN does not enforce signed URLs or origin access controls.
+
+```bash
+# Scope-checked example: test a discovered media path
+curl -sI "https://cdn.target.example/media/private-video.mp4" | head -n 5
+# Look for 200 OK without auth cookies/headers
+```
+
+Why it works: media assets are frequently uploaded to a public or weakly protected CDN bucket or distribution while the app UI gates access. When to use: after discovering media URLs via JS, HAR, or recon, and confirming the asset is in scope.
+
+Sources:
+- https://bugbountytips.org/ (CDN media URL tip, 13 Dec 2026)
+
+Related: [[Access-Control-Playbook|access control]], [[Dorking-Arsenal|dorking]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

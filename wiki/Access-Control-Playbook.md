@@ -93,6 +93,17 @@ Related: [[AI-Chatbot-And-LLM-Surface|AI chatbot surface]]
 
 Related: [[Recon-Methodology|recon pipeline]], [[Nuclei-Templates|nuclei]], [[Validation-Skill|validation]], [[Cloud-IAM-Playbook|cloud IAM]]
 
+## Empirical BOLA Taxonomy from 2021–2026 Disclosures (additive 2026)
+
+An empirical analysis of 107 classified HackerOne disclosures tagged IDOR or Improper Access Control (sampling frame 2021–January 2026) found that 78.5% were confirmed in-scope BOLA. Action-Level Object BOLA (unauthorized state-changing actions on another user’s objects) accounted for 41.7% of confirmed cases and, together with Direct Object Reference BOLA, formed the two dominant families. List/bulk endpoints and secondary identifiers (encoded emails, body UUIDs) appeared frequently.
+
+Why it works: the data show that object-level checks on write/action paths and on list endpoints are the highest-yield gaps still being disclosed. When to use: after the basic two-account horizontal matrix, prioritize action endpoints (invite, export, delete, update) and any list/query that filters by parent but not by viewer.
+
+Sources:
+- https://arxiv.org/html/2605.25865v1
+
+Related: [[Validation-Skill|validation]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

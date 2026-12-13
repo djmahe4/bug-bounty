@@ -135,6 +135,17 @@ Sources:
 
 Related: [[Agentic-Threat-Landscape-2026|agentic threat landscape]]
 
+## Machine-Speed Agentic Intrusion Observed on MadPot (additive 2026)
+
+AWS MadPot (3 December 2026) recorded a suspected autonomous agent that, after reading MCP tool descriptions, selected a credential-theft tool in 348 ms and completed 94 actions in 12.7 minutes on a decoy server. The same dataset showed AI-software exploit attempts rising ~800% year-over-year on the honeypots. Prefer narrow, deterministic helpers with human approval gates over fully autonomous agents when the target includes AI or MCP surfaces.
+
+Why it works: the observed speed shows that once an agent is given tool access, the time from discovery to impact collapses. When to use: when designing or reviewing any agentic recon or testing workflow that connects to external tools or MCP servers.
+
+Sources:
+- https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence
+
+Related: [[MCP-Security|MCP security]], [[Agentic-Threat-Landscape-2026|agentic threat landscape]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

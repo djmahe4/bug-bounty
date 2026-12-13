@@ -75,6 +75,17 @@ Sources:
 
 Related: [[AI-Report-Hygiene-2026|AI report hygiene]], [[Validation-Skill|validation]]
 
+## GitHub Bounty Volume and AI Validation Gate (additive 2026)
+
+GitHub paid $967,280 in bug bounties between 1 January and 30 November 2026 (up from $756,278 for all of 2025) across 4,100 submissions. The program attributes part of the increase to more researchers and to AI reshaping vulnerability research. In response, GitHub requires a working proof of concept and asks researchers to validate model output before submission; unverified AI-generated candidates are treated as leads, not findings.
+
+Why it works: platforms now explicitly gate AI-assisted submissions on human-verified reproduction. When to use: any time an agent or LLM produces a candidate finding for a program that accepts AI assistance.
+
+Sources:
+- https://dev.to/fredericktolliver/ai-assisted-bug-hunting-is-changing-triage-before-it-changes-the-vulnerability-count-539c
+
+Related: [[AI-Report-Hygiene-2026|AI report hygiene]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

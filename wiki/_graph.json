@@ -1,6 +1,6 @@
 {
   "broken": [],
-  "generated_at": "2026-12-12T22:42:30Z",
+  "generated_at": "2026-12-13T22:42:43Z",
   "orphans": [],
   "pages": {
     "access-control-playbook": {
@@ -178,6 +178,7 @@
         "ai-agent-exposure-playbook",
         "ai-agentic-workflows",
         "ai-chatbot-and-llm-surface",
+        "dorking-arsenal",
         "recon-methodology",
         "tooling-2026"
       ],
@@ -194,6 +195,7 @@
       "category": "recon",
       "in_links": [
         "ai-chatbot-and-llm-surface",
+        "cloud-iam-playbook",
         "home",
         "recon-methodology"
       ],

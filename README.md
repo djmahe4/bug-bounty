@@ -214,4 +214,10 @@ Additive wiki and skills generated from 2025–2026 public methodologies. Indexe
 - Bugcrowd Signal quality score (December 2026) appended to Platform-Rules-2026 — private 0–100 impact-weighted score that drives submission throttling
 - MCP reference server v2.8.0 patches (fetch decompression, filesystem TOCTOU, Git trust model) appended to MCP-Security
 
+## 2026 Additions (auto-curated)
+- AWS MadPot MCP observations (94-action autonomous agent in 12.7 min, ~800% AI exploit growth) and PostHog MCP chain (329 AI keys) appended to MCP-Security
+- Empirical BOLA taxonomy (Action-Level dominant in 2021–2026 HackerOne sample) appended to Access-Control-Playbook
+- CDN media URL authentication gaps appended to Cloud-IAM-Playbook
+- GitHub bounty volume ($967k YTD) and AI validation gate appended to Platform-Rules-2026
+- Machine-speed agentic intrusion note appended to AI-Agentic-Workflows
 

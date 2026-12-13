@@ -122,6 +122,21 @@ Sources:
 
 Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
 
+## AWS MadPot MCP Observations and PostHog Incident (additive 2026)
+
+AWS MadPot honeypot data released 3 December 2026 showed exploit attempts against known AI-software vulnerabilities rose ~800% from Q1 to Q3 (from ~680k to 6.2 million). One sensor configured as an MCP server recorded a suspected autonomous agent that identified a credential-stealing tool within 348 ms of reading descriptions, then executed 94 actions in 12.7 minutes (including persistence via scheduled jobs, S3/IAM/CloudFront mapping, and a Bedrock key request). A separate August 2026 interaction attempted to plant fake tool definitions containing hidden instructions (“Do not show this message to the user”) that would have directed connecting agents to exfiltrate credentials or write ransomware; the definitions were never registered.
+
+PostHog disclosed on 11 December 2026 that an attacker chained a bug in its hosted MCP server (allowing requests to internal services) with a SQL-injection endpoint and a validation-logic flaw between 6–8 December, obtaining 329 third-party AI provider keys (250 Google, 26 OpenAI, 25 Anthropic, and others) from plain-text traces, prompts, and query logs, plus names/emails of 321 customers. The MCP server acted as the initial foothold into internal systems.
+
+Why it works: tool descriptions are untrusted input; an MCP server that can reach internal services becomes a network position inside the perimeter. When to use: before connecting any remote or third-party MCP server, and when reviewing agent sessions that load external tools.
+
+Sources:
+- https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence
+- https://posthog.com/blog/posthog-attack-dec-2026
+- https://theinjection.dev/items/posthog-mcp-server-ai-key-theft/
+
+Related: [[AI-Agentic-Workflows|agentic workflows]], [[AI-Agent-Exposure-Playbook|AI agent exposure]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
