@@ -91,6 +91,7 @@ Related: [[AI-Report-Hygiene-2026|AI report hygiene]]
 ## Backlinks
 
 - [[ai-report-hygiene-2026\|AI Report Hygiene 2026]]
+- [[mcp-security\|MCP Security]]
 - [[nuclei-templates\|Nuclei Templates]]
 - [[validation-skill\|Validation Skill]]
 

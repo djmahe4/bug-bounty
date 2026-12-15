@@ -118,6 +118,8 @@ Related: [[Cloud-IAM-Playbook|cloud playbook]], [[MCP-Security|MCP security]], [
 
 ## Related
 
+- [[Agentic-Scope-Enforcement|agentic scope enforcement skill]] — deterministic gates for agentic recon
+
 - [[AI-Chatbot-And-LLM-Surface|AI chatbot surface]]
 - [[AI-Agent-Exposure-Playbook|AI agent exposure]]
 - [[Agentic-Threat-Landscape-2026|agentic threat landscape]]
@@ -140,8 +142,10 @@ Sources:
 ## Backlinks
 
 - [[access-control-playbook\|Access Control Playbook]]
+- [[agentic-scope-enforcement\|Agentic Scope Enforcement]]
 - [[agentic-threat-landscape-2026\|Agentic Threat Landscape 2026]]
 - [[ai-agent-exposure-playbook\|AI Agent Exposure Playbook]]
+- [[ai-agentic-workflows\|AI Agentic Workflows]]
 - [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
 - [[cloud-iam-playbook\|Cloud IAM Playbook]]
 - [[dorking-arsenal\|Dorking Arsenal]]

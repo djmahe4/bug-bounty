@@ -137,10 +137,44 @@ Sources:
 
 Related: [[AI-Agentic-Workflows|agentic workflows]], [[AI-Agent-Exposure-Playbook|AI agent exposure]]
 
+
+## Google MCP Toolbox authRequired Bypass CVE-2026-115487 (additive 2026)
+
+Google’s MCP Toolbox for Databases (formerly genai-toolbox) ignored the `authRequired` setting on 25 tools for approximately nine months. Versions 0.26.0 through 1.14.0 allowed unauthenticated callers to invoke AlloyDB Admin and Cloud SQL Admin tools that then acted with the server’s Application Default Credentials. The fix landed in pull request 4254 (merged 12 October 2026) and is present in release 1.15.0 (22 October 2026) and later. CVE-2026-115487 (CVSS 9.1 / 9.5) was published on 14 December 2026. Eleven of the 25 tools can create or modify resources (create cluster/instance/user, clone, restore backup, etc.).
+
+Why it works: the per-tool override simply returned true, so the manifest claimed protection while the handler did not enforce it. When to use: any time you or a program target runs MCP Toolbox as an HTTP server reachable by others, or when reviewing agent tooling that pins older Toolbox versions (Gemini CLI extensions still pin 1.9.0). Prefer `useClientOAuth: true` so Google Cloud IAM checks the caller, keep admin sources read-only unless write is required, and place the server behind an identity-aware proxy.
+
+Sources:
+- https://i10x.ai/news/google-mcp-toolbox-flaw-unauthenticated-cloud-sql-alloydb-admin-tools-cve-2026-115487
+- https://github.com/googleapis/mcp-toolbox/pull/4254
+- https://github.com/googleapis/mcp-toolbox/releases/tag/v1.15.0
+
+Related: [[Cloud-IAM-Playbook|cloud IAM]], [[AI-Agent-Exposure-Playbook|AI agent exposure]]
+
+## Additional MCP Server Auth and Promise Failures (additive 2026)
+
+December 2026 continued the pattern of MCP servers failing at the authorization boundary or advertising guards that the code does not enforce:
+
+- jupyter-mcp-server ≤ 1.0.2 (CVE-2026-77318, CVSS 7.3): standalone streamable-http mode required MCP_TOKEN on `/mcp` but not on custom management routes (`PUT /api/connect`, `/api/stop`). An unauthenticated caller could reset the backend URL and token, causing the server to connect to attacker-controlled Jupyter infrastructure. Fixed in 1.0.3.
+- nextcloud-mcp-server (multiple advisories 11–12 December 2026): CORS allowing credentials from any origin plus disabled host checks let any web page a victim visits start an MCP session and call write tools.
+- DevLab research (as of 5 December 2026) identified 21 open-source MCP servers whose declared guards (`readOnly`, `confirm=true`, `readOnlyHint`) did not hold; the model can set the confirmation flag itself. Of 296 confirmed vulnerabilities, 164 were reachable by a single tool call with attacker-chosen arguments.
+
+Why it works: authorization logic is frequently applied only to the protocol endpoint while management routes or tool implementations remain open, and “safe” flags are often advisory. When to use: before adding any third-party or community MCP server to an agent workflow, and when auditing tool descriptions or configuration promises.
+
+Sources:
+- https://theinjection.dev/learn/mcp/
+- https://theinjection.dev/learn/mcp/
+- https://dev.to/sergeevdms/read-only-confirmtrue-and-other-promises-the-code-does-not-keep-48a3
+
+Related: [[AI-Agentic-Workflows|agentic workflows]], [[Platform-Rules-2026|platform rules]]
+
+Related operational skill: [[Agentic-Scope-Enforcement|agentic scope enforcement skill]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
+- [[agentic-scope-enforcement\|Agentic Scope Enforcement]]
 - [[agentic-threat-landscape-2026\|Agentic Threat Landscape 2026]]
 - [[ai-agent-exposure-playbook\|AI Agent Exposure Playbook]]
 - [[ai-agentic-workflows\|AI Agentic Workflows]]

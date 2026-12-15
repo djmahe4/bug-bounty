@@ -221,3 +221,11 @@ Additive wiki and skills generated from 2025–2026 public methodologies. Indexe
 - GitHub bounty volume ($967k YTD) and AI validation gate appended to Platform-Rules-2026
 - Machine-speed agentic intrusion note appended to AI-Agentic-Workflows
 
+
+## 2026 Additions (auto-curated)
+- [Agentic Scope Enforcement](wiki/Agentic-Scope-Enforcement.md) — deterministic scope gates for agentic recon and MCP workflows
+- [Agentic Scope Enforcement Skill](skills/agentic-scope-enforcement-skill.md) — deterministic scope gates (huntleash and equivalents) for agentic recon and MCP workflows
+- Google MCP Toolbox CVE-2026-115487 (authRequired ignored on 25 tools) and additional December 2026 MCP auth/promise failures appended to MCP-Security
+- Scope enforcement tools (huntleash, forkgap, patchsiblings) appended to AI-Agentic-Workflows
+- Community fast fuzzing collections (reewardius/nuclei-fast-templates) appended to Nuclei-Templates
+- 2026 BOLA header-bypass cases and arXiv taxonomy follow-up appended to Access-Control-Playbook

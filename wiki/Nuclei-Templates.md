@@ -249,6 +249,32 @@ Sources:
 
 Related: [[Nuclei-Condition-Templates|condition templates]]
 
+
+## Community Fast Fuzzing Collections (additive 2026)
+
+reewardius/nuclei-fast-templates provides a curated set of nuclei templates optimized for both passive and active fuzzing. Typical pipeline:
+
+```bash
+# Passive
+katana -u root.txt -ps -f qurl -o passive.txt && \
+uro -i passive.txt -o dedupe.txt && \
+nuclei -l dedupe.txt -tags fuzzing-req -dast -t nuclei-fast-templates/ -fuzz-param-frequency 10000
+
+# Active
+katana -u alive_http_services.txt -ct 3m -ef js,png,css,jpeg,jpg,woff2 -c 50 -p 50 -rl 300 -d 5 -iqp -o katana.txt && \
+nuclei -l katana.txt -tags fuzzing-req -dast -t nuclei-fast-templates/ -fuzz-param-frequency 10000
+```
+
+Useful tags include `fuzzing-req`, `fuzzing-rce`, `fuzzing-redirect`, `fuzzing-xxe`, `cache`, `logs`, `backup`. Run cache/logs/backup templates separately because they increase scan time.
+
+Why it works: high-frequency parameter fuzzing combined with katana/uro deduplication surfaces injection points that version-only templates miss, while the tag system lets you limit impact. When to use: after passive recon has produced a live URL list and you need targeted fuzzing inside program rate limits. Always validate hits with the seven-question gate; fuzzing templates are not proof.
+
+Sources:
+- https://github.com/reewardius/nuclei-fast-templates
+- https://github.com/projectdiscovery/nuclei-templates
+
+Related: [[Nuclei-Condition-Templates|condition templates]], [[Recon-Methodology|recon methodology]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

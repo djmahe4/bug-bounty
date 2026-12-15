@@ -1,6 +1,6 @@
 {
   "broken": [],
-  "generated_at": "2026-12-13T22:42:43Z",
+  "generated_at": "2026-12-15T22:42:46Z",
   "orphans": [],
   "pages": {
     "access-control-playbook": {
@@ -29,6 +29,29 @@
         "owasp"
       ],
       "title": "Access Control Playbook"
+    },
+    "agentic-scope-enforcement": {
+      "category": "methodology",
+      "in_links": [
+        "ai-agentic-workflows",
+        "mcp-security",
+        "recon-methodology",
+        "validation-skill"
+      ],
+      "out_links": [
+        "ai-agentic-workflows",
+        "mcp-security",
+        "recon-methodology",
+        "validation-skill"
+      ],
+      "tags": [
+        "agentic",
+        "scope",
+        "mcp",
+        "validation",
+        "workflow"
+      ],
+      "title": "Agentic Scope Enforcement"
     },
     "agentic-threat-landscape-2026": {
       "category": "methodology",
@@ -84,6 +107,7 @@
     "ai-agentic-workflows": {
       "category": "methodology",
       "in_links": [
+        "agentic-scope-enforcement",
         "agentic-threat-landscape-2026",
         "ai-agent-exposure-playbook",
         "ai-chatbot-and-llm-surface",
@@ -99,11 +123,13 @@
       ],
       "out_links": [
         "access-control-playbook",
+        "agentic-scope-enforcement",
         "agentic-threat-landscape-2026",
         "ai-agent-exposure-playbook",
         "ai-chatbot-and-llm-surface",
         "cloud-iam-playbook",
         "mcp-security",
+        "recon-methodology",
         "tooling-2026",
         "validation-skill",
         "web3-smart-contract-playbook"
@@ -170,6 +196,7 @@
         "ai-agentic-workflows",
         "dorking-arsenal",
         "learning-path",
+        "mcp-security",
         "recon-methodology",
         "tooling-2026"
       ],
@@ -260,6 +287,7 @@
     "mcp-security": {
       "category": "methodology",
       "in_links": [
+        "agentic-scope-enforcement",
         "agentic-threat-landscape-2026",
         "ai-agent-exposure-playbook",
         "ai-agentic-workflows",
@@ -269,9 +297,12 @@
         "tooling-2026"
       ],
       "out_links": [
+        "agentic-scope-enforcement",
         "agentic-threat-landscape-2026",
         "ai-agent-exposure-playbook",
         "ai-agentic-workflows",
+        "cloud-iam-playbook",
+        "platform-rules-2026",
         "tooling-2026",
         "validation-skill"
       ],
@@ -334,6 +365,7 @@
       "category": "methodology",
       "in_links": [
         "ai-report-hygiene-2026",
+        "mcp-security",
         "nuclei-templates",
         "validation-skill"
       ],
@@ -355,8 +387,10 @@
       "category": "recon",
       "in_links": [
         "access-control-playbook",
+        "agentic-scope-enforcement",
         "agentic-threat-landscape-2026",
         "ai-agent-exposure-playbook",
+        "ai-agentic-workflows",
         "ai-chatbot-and-llm-surface",
         "cloud-iam-playbook",
         "dorking-arsenal",
@@ -368,6 +402,7 @@
       ],
       "out_links": [
         "access-control-playbook",
+        "agentic-scope-enforcement",
         "agentic-threat-landscape-2026",
         "ai-agent-exposure-playbook",
         "ai-chatbot-and-llm-surface",
@@ -419,6 +454,7 @@
       "category": "methodology",
       "in_links": [
         "access-control-playbook",
+        "agentic-scope-enforcement",
         "ai-agentic-workflows",
         "ai-chatbot-and-llm-surface",
         "ai-report-hygiene-2026",
@@ -429,6 +465,7 @@
       ],
       "out_links": [
         "access-control-playbook",
+        "agentic-scope-enforcement",
         "ai-agentic-workflows",
         "ai-chatbot-and-llm-surface",
         "ai-report-hygiene-2026",

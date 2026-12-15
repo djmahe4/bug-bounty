@@ -104,6 +104,25 @@ Sources:
 
 Related: [[Validation-Skill|validation]]
 
+
+## 2026 BOLA Header Bypass and Empirical Taxonomy Follow-up (additive 2026)
+
+An arXiv preprint (2605.25865, May 2026) analyzed 107 classified HackerOne disclosures tagged IDOR or Improper Access Control (2021–2026 sample). 84 (78.5 %) were confirmed in-scope BOLA. Action-Level Object BOLA (unauthorized state-changing actions on another user’s objects) accounted for 41.7 % of confirmed cases and tied Direct Object Reference BOLA as the dominant families.
+
+Concrete 2026 cases continue the pattern:
+
+- CVE-2026-30956 (OneUptime, CVSS 9.9): `is-multi-tenant-query` header bypass plus `projectid` header override allowed cross-tenant data exposure, reset-token leak and account takeover.
+- Zitadel Management API issues (CVE-2026-32131 and related): low-privilege tokens could read other tenants’ OIDC configuration.
+- GraphQL field-level / nested-object pivots remain high-value; a December 2025 HackerOne report ($12 500) changed `certificationId` in a mutation to delete other users’ records.
+
+Why it works: many APIs still trust client-supplied tenant or object identifiers in headers or GraphQL variables without a server-side ownership check. When to use: after mapping authenticated endpoints that accept an object ID, tenant header, or GraphQL variable; always test with two accounts in the same tenant and one account from a different tenant when the program permits.
+
+Sources:
+- https://arxiv.org/html/2605.25865v1
+- https://github.com/H-mmer/pentest-agents (hunt-idor skill references)
+
+Related: [[Cloud-IAM-Playbook|cloud IAM]], [[Validation-Skill|validation skill]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

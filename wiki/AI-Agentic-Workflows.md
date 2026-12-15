@@ -74,8 +74,6 @@ Google Threat Intelligence Group (November 2026) reported operational use of mul
 MCP servers continue to surface OAuth Dynamic Client Registration issues that enable one-click account takeover when redirect-URI validation or consent is weak (Salt Labs, December 2026). See [[MCP-Security|MCP security playbook]] for the checklist.
 
 Related: [[Cloud-IAM-Playbook|cloud IAM]], [[Web3-Smart-Contract-Playbook|Web3 playbook]]
-
-
 ## 2026 Platform AI Report Policies (additive)
 
 Stingrai’s July 2026 census of 53 published policies found zero that ban AI outright. All major platforms (HackerOne, Bugcrowd, Intigriti, YesWeHack) require the human researcher to verify accuracy, provide a working reproduction, and own the submission. Unverified AI-generated reports are closed or trigger conduct review.
@@ -145,11 +143,31 @@ Sources:
 - https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence
 
 Related: [[MCP-Security|MCP security]], [[Agentic-Threat-Landscape-2026|agentic threat landscape]]
+## Scope Enforcement Tools for Agentic Bug-Bounty Workflows (additive 2026)
+
+Researcher Mohamed Ibrahim Zwanski released three MIT-licensed tools in December 2026 that integrate with MCP servers and Claude Code to reduce out-of-scope risk and unpatched-code drift:
+
+- **huntleash**: pulls program scope from HackerOne, Bugcrowd, Intigriti and YesWeHack, then blocks unauthorized targets at three layers (Claude Code hook, inline proxy, MCP boundary). Handles parser tricks such as userinfo, hex/integer IPs and third-party CNAMEs.
+- **forkgap**: traces missing security patches across forks.
+- **patchsiblings**: finds unfixed twin vulnerabilities in related codebases.
+
+Why it works: autonomous agents and coding assistants issue requests faster than a human can review every target; a deterministic scope gate at the tool boundary prevents accidental program bans. When to use: any agentic recon or testing pipeline that can emit HTTP requests or tool calls against live targets. Combine with the seven-question validation gate before any report.
+
+Sources:
+- 
+- https://github.com/zwanski2019/huntleash
+- https://github.com/zwanski2019/forkgap
+- https://github.com/zwanski2019/patchsiblings
+
+Related: [[Recon-Methodology|recon methodology]], [[Validation-Skill|validation skill]], [[MCP-Security|MCP security]]
+
+Related operational skill: [[Agentic-Scope-Enforcement|agentic scope enforcement skill]]
 
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
+- [[agentic-scope-enforcement\|Agentic Scope Enforcement]]
 - [[agentic-threat-landscape-2026\|Agentic Threat Landscape 2026]]
 - [[ai-agent-exposure-playbook\|AI Agent Exposure Playbook]]
 - [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]

@@ -69,11 +69,14 @@ Related: [[AI-Agentic-Workflows|agentic workflows]], [[AI-Chatbot-And-LLM-Surfac
 
 [[AI-Report-Hygiene-2026|AI report hygiene]] — pre-submit checks for AI-assisted reports.
 
+Related operational skill: [[Agentic-Scope-Enforcement|agentic scope enforcement]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
 - [[access-control-playbook\|Access Control Playbook]]
+- [[agentic-scope-enforcement\|Agentic Scope Enforcement]]
 - [[ai-agentic-workflows\|AI Agentic Workflows]]
 - [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
 - [[ai-report-hygiene-2026\|AI Report Hygiene 2026]]

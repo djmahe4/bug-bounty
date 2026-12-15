@@ -129,6 +129,7 @@ Related: [[Access-Control-Playbook|access control]], [[Dorking-Arsenal|dorking]]
 - [[ai-agentic-workflows\|AI Agentic Workflows]]
 - [[dorking-arsenal\|Dorking Arsenal]]
 - [[learning-path\|Learning Path]]
+- [[mcp-security\|MCP Security]]
 - [[recon-methodology\|Recon Methodology]]
 - [[tooling-2026\|Tooling 2026]]
 
