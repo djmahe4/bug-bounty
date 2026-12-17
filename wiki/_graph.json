@@ -1,6 +1,6 @@
 {
   "broken": [],
-  "generated_at": "2026-12-15T22:42:46Z",
+  "generated_at": "2026-12-17T22:41:37Z",
   "orphans": [],
   "pages": {
     "access-control-playbook": {
@@ -112,6 +112,7 @@
         "ai-agent-exposure-playbook",
         "ai-chatbot-and-llm-surface",
         "ai-report-hygiene-2026",
+        "bugbounty-fyi-mcp",
         "cloud-iam-playbook",
         "home",
         "learning-path",
@@ -127,6 +128,7 @@
         "agentic-threat-landscape-2026",
         "ai-agent-exposure-playbook",
         "ai-chatbot-and-llm-surface",
+        "bugbounty-fyi-mcp",
         "cloud-iam-playbook",
         "mcp-security",
         "recon-methodology",
@@ -188,6 +190,29 @@
       ],
       "title": "AI Report Hygiene 2026"
     },
+    "bugbounty-fyi-mcp": {
+      "category": "tooling",
+      "in_links": [
+        "ai-agentic-workflows",
+        "home",
+        "recon-methodology",
+        "tooling-2026"
+      ],
+      "out_links": [
+        "ai-agentic-workflows",
+        "platform-rules-2026",
+        "recon-methodology",
+        "tooling-2026"
+      ],
+      "tags": [
+        "mcp",
+        "bugbounty",
+        "recon",
+        "programs",
+        "scope"
+      ],
+      "title": "Bugbounty.fyi MCP"
+    },
     "cloud-iam-playbook": {
       "category": "exploitation",
       "in_links": [
@@ -247,6 +272,7 @@
       "out_links": [
         "ai-agent-exposure-playbook",
         "ai-agentic-workflows",
+        "bugbounty-fyi-mcp",
         "dorking-arsenal",
         "learning-path",
         "nuclei-templates",
@@ -365,6 +391,7 @@
       "category": "methodology",
       "in_links": [
         "ai-report-hygiene-2026",
+        "bugbounty-fyi-mcp",
         "mcp-security",
         "nuclei-templates",
         "validation-skill"
@@ -392,6 +419,7 @@
         "ai-agent-exposure-playbook",
         "ai-agentic-workflows",
         "ai-chatbot-and-llm-surface",
+        "bugbounty-fyi-mcp",
         "cloud-iam-playbook",
         "dorking-arsenal",
         "home",
@@ -406,6 +434,7 @@
         "agentic-threat-landscape-2026",
         "ai-agent-exposure-playbook",
         "ai-chatbot-and-llm-surface",
+        "bugbounty-fyi-mcp",
         "cloud-iam-playbook",
         "dorking-arsenal",
         "mcp-security",
@@ -424,6 +453,7 @@
       "category": "tooling",
       "in_links": [
         "ai-agentic-workflows",
+        "bugbounty-fyi-mcp",
         "cloud-iam-playbook",
         "home",
         "learning-path",
@@ -435,6 +465,7 @@
       "out_links": [
         "agentic-threat-landscape-2026",
         "ai-agentic-workflows",
+        "bugbounty-fyi-mcp",
         "cloud-iam-playbook",
         "mcp-security",
         "nuclei-condition-templates",

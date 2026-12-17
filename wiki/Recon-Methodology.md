@@ -117,6 +117,8 @@ Source: https://raw.githubusercontent.com/su6osec/Bug-Bounty-Hunting-Methodology
 Related: [[Cloud-IAM-Playbook|cloud playbook]], [[MCP-Security|MCP security]], [[Access-Control-Playbook|access control]]
 
 ## Related
+- [[Bugbounty-Fyi-MCP|bugbounty.fyi program lookup]]
+
 
 - [[Agentic-Scope-Enforcement|agentic scope enforcement skill]] — deterministic gates for agentic recon
 
@@ -147,6 +149,7 @@ Sources:
 - [[ai-agent-exposure-playbook\|AI Agent Exposure Playbook]]
 - [[ai-agentic-workflows\|AI Agentic Workflows]]
 - [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
+- [[bugbounty-fyi-mcp\|Bugbounty.fyi MCP]]
 - [[cloud-iam-playbook\|Cloud IAM Playbook]]
 - [[dorking-arsenal\|Dorking Arsenal]]
 - [[home\|Home]]

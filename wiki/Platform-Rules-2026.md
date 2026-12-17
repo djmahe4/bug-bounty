@@ -86,11 +86,27 @@ Sources:
 
 Related: [[AI-Report-Hygiene-2026|AI report hygiene]]
 
+
+
+## Bug Slop Volume and HackerOne Code of Conduct (additive 2026)
+
+An Originality.AI study (December 2026) documented rapid growth in probable AI-generated reports (“bug slop”). Apache Logging saw nearly tenfold growth in monthly report rate; Bugcrowd submission queues grew more than 334% over three weeks; HackerOne received 46,947 submissions in March 2026 (76% higher than March 2025). Of 16 public policies that addressed AI, 13 required some form of human verification. HackerOne’s Community Member Code of Conduct (updated) explicitly prohibits large-scale submission of low-signal or unverified reports, including misuse of AI tools, and lists enforcement from final warning to temporary ban to permanent ban.
+
+Why it works: platforms now measure and penalize volume of unvalidated AI output. When to use: before submitting any report that used an LLM for drafting, discovery, or severity estimation.
+
+Sources:
+- https://originality.ai/blog/bug-slop-study
+- https://www.hackerone.com/policies/code-of-conduct
+- https://xhack.io/blog/ai-bug-bounty-policy
+
+Related: [[AI-Report-Hygiene-2026|AI report hygiene]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
 
 - [[ai-report-hygiene-2026\|AI Report Hygiene 2026]]
+- [[bugbounty-fyi-mcp\|Bugbounty.fyi MCP]]
 - [[mcp-security\|MCP Security]]
 - [[nuclei-templates\|Nuclei Templates]]
 - [[validation-skill\|Validation Skill]]

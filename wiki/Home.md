@@ -35,6 +35,9 @@ This wiki is an additive, structured knowledge base for modern bug-bounty work (
 
 Last reviewed: 2026-11-25
 
+## Related
+- [[Bugbounty-Fyi-MCP|bugbounty.fyi MCP]]
+
 <!-- backlinks:auto-start -->
 
 _No backlinks yet._

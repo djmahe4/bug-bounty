@@ -63,6 +63,19 @@ grep -iE 'agent|copilot|mcp|assistant|ai-|iframe' httpx.txt > agent_candidates.t
 
 Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]], [[AI-Agentic-Workflows|agentic workflows]], [[MCP-Security|MCP security]], [[Recon-Methodology|recon methodology]]
 
+
+
+## Skill Rotsquatting Notes (additive 2026)
+
+December 2026 research from Bloom Security showed that AI agent skills frequently contain dangling package or skill-name references. Claiming those names and serving content produced more than 200,000 downloads in 48 hours across enterprise endpoints. The same pattern appears in earlier 2026 skill-marketplace campaigns. For hunters this means agent skill marketplaces and package registries used by in-scope AI features are additional supply-chain surfaces to inventory (passively) and to avoid when configuring your own agents.
+
+Why it works: the agent treats the skill text as instructions and resolves external names with its privileges. When to use: during agent exposure discovery and before loading any community skill into a testing agent.
+
+Sources:
+- https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html
+
+Related: [[MCP-Security|MCP security]], [[AI-Agent-Exposure-Playbook|AI agent exposure]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

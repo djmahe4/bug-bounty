@@ -229,3 +229,9 @@ Additive wiki and skills generated from 2025–2026 public methodologies. Indexe
 - Scope enforcement tools (huntleash, forkgap, patchsiblings) appended to AI-Agentic-Workflows
 - Community fast fuzzing collections (reewardius/nuclei-fast-templates) appended to Nuclei-Templates
 - 2026 BOLA header-bypass cases and arXiv taxonomy follow-up appended to Access-Control-Playbook
+
+## 2026 Additions (auto-curated)
+- [Bugbounty.fyi MCP](wiki/Bugbounty-Fyi-MCP.md) — free read-only MCP for live program scope, rewards, and policy lookup
+- [Bugbounty.fyi MCP Skill](skills/bugbounty-fyi-mcp-skill.md) — operational workflow for Phase-0 scope checks via the MCP
+- Skill rotsquatting and agent skill supply-chain notes appended to MCP-Security and Agentic-Threat-Landscape-2026
+- Bug slop volume study and HackerOne Code of Conduct AI enforcement appended to Platform-Rules-2026

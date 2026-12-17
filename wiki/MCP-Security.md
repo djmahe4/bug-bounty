@@ -170,6 +170,22 @@ Related: [[AI-Agentic-Workflows|agentic workflows]], [[Platform-Rules-2026|platf
 
 Related operational skill: [[Agentic-Scope-Enforcement|agentic scope enforcement skill]]
 
+
+
+## Skill Rotsquatting and Agent Skill Supply Chain (additive 2026)
+
+Bloom Security’s Atlas 2026 report (December 2026) demonstrated skill rotsquatting: AI agent skills that still reference unregistered package or skill names. Researchers claimed the dangling names, published harmless placeholders, and observed more than 200,000 downloads in 48 hours, including from Fortune 500 endpoints. A skill is treated as trusted instruction; the agent resolves the name and may execute the new content with its own permissions.
+
+Analysis of public skill marketplaces (LobeHub, skills.sh, agentskill.sh) found 3,749 dangling references across 3,526 skills; 2,692 of the names were free to register. Related 2026 campaigns include TrojanPony (AIR Security) delivering credential stealers via fake Claude Code skills and earlier trojanized skills on skills.sh that reached millions of downloads.
+
+Why it works: skills are plain-text instructions the agent trusts; a rotted reference plus an attacker-controlled name creates a supply-chain path with no repository compromise or human click. When to use: before installing any third-party agent skill or MCP package, and when auditing skills already loaded in an agent session.
+
+Sources:
+- https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html
+- https://www.scyscan.com/news/ai-agents-at-fortune-500-firms-download-researcher-planted-packages-in-supply-chain-experiment/
+
+Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]], [[Agentic-Threat-Landscape-2026|agentic threat landscape]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

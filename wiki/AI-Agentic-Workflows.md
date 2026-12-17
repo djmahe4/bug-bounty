@@ -163,6 +163,9 @@ Related: [[Recon-Methodology|recon methodology]], [[Validation-Skill|validation 
 
 Related operational skill: [[Agentic-Scope-Enforcement|agentic scope enforcement skill]]
 
+## Related
+- [[Bugbounty-Fyi-MCP|bugbounty.fyi MCP]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
@@ -172,6 +175,7 @@ Related operational skill: [[Agentic-Scope-Enforcement|agentic scope enforcement
 - [[ai-agent-exposure-playbook\|AI Agent Exposure Playbook]]
 - [[ai-chatbot-and-llm-surface\|AI Chatbot and LLM Attack Surface]]
 - [[ai-report-hygiene-2026\|AI Report Hygiene 2026]]
+- [[bugbounty-fyi-mcp\|Bugbounty.fyi MCP]]
 - [[cloud-iam-playbook\|Cloud IAM Playbook]]
 - [[home\|Home]]
 - [[learning-path\|Learning Path]]
