@@ -123,6 +123,34 @@ Sources:
 
 Related: [[Cloud-IAM-Playbook|cloud IAM]], [[Validation-Skill|validation skill]]
 
+
+
+## Unauthenticated IDOR Leading to Account Takeover (additive 2026)
+
+Purpose: Capture cases where an unauthenticated or low-privilege caller can mutate another user’s identity attribute (email, phone, recovery method) and then complete password reset. These still appear in 2026 HackerOne disclosures and map cleanly to BOLA Action-Level.
+
+### Concrete pattern from disclosed reports
+
+1. Registration or profile endpoint returns a numeric or UUID user identifier in the response body.
+2. An unauthenticated or session-less request to an update endpoint accepts that identifier plus a new email/phone.
+3. Password-reset flow then sends the token to the attacker-controlled address.
+
+Example impact observed: change of account email without authentication, followed by recovery-driven takeover (DoD program, report #685338 class).
+
+### Additional places object references hide (beyond path/query)
+
+- JSON body fields that look like “id”, “user_id”, “account”, “profileId”.
+- Header values (X-User-Id, X-Account) that the backend trusts when a valid session cookie is also present.
+- GraphQL arguments or mutation inputs.
+- Encoded values (base64, JWT sub claim) that decode to a different user’s identifier.
+- Secondary endpoints (avatar upload, webhook config, billing) that accept the same identifier.
+
+When to use: After you have two test accounts and have confirmed the program allows testing of account-update and recovery flows. Stop at the minimal proof that Account A’s session (or no session) changed Account B’s email.
+
+Sources:
+- Public HackerOne disclosures of unauthenticated profile-update IDOR leading to recovery ATO (class observed in 2026 DoD-related reports)
+- https://dev.to/sekhonetz/testing-rest-api-authorization-flaws-a-practical-guide-to-catching-idorbola-40fh (practical IDOR/BOLA locations)
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

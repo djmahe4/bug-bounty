@@ -117,6 +117,8 @@ Source: https://raw.githubusercontent.com/su6osec/Bug-Bounty-Hunting-Methodology
 Related: [[Cloud-IAM-Playbook|cloud playbook]], [[MCP-Security|MCP security]], [[Access-Control-Playbook|access control]]
 
 ## Related
+
+- Origin IP and cloud takeover skill (`skills/origin-ip-takeover-skill.md`) — operational workflow for the pipeline above.
 - [[Bugbounty-Fyi-MCP|bugbounty.fyi program lookup]]
 
 
@@ -138,6 +140,39 @@ Why it works: many exposed agents appear as ordinary subdomains or iframe embeds
 
 Sources:
 - https://blog.lufsec.com/avishai-efrat-zenity-exposed-ai-agents/
+
+
+
+## Origin IP Discovery and S3 Takeover Pipeline (additive 2026)
+
+Purpose: Surface origin IPs behind WAFs/CDNs and claimable cloud buckets that still appear in 2025–2026 disclosures. Use only after passive recon has produced candidate CNAMEs; treat every claim as a potential takeover that must be verified in-scope.
+
+### S3 / cloud bucket takeover one-liner (from Cyber-note methodology)
+
+```bash
+subfinder -d target.com -silent \
+| dnsx -silent -cname \
+| grep -E "s3.amazonaws|storage.googleapis|blob.core.windows" \
+| httpx -mc 404 -silent \
+| while read -r sub; do
+    # Claim only if program scope explicitly allows and bucket name is free
+    echo "CANDIDATE: $sub"
+  done
+```
+
+Why it works: Many programs still leave dangling CNAMEs pointing at unclaimed S3/GCS/Azure blobs. A 404 on the bucket name is a strong signal. When to use: After Phase 1–2 passive/active subdomain enum, before deep exploitation. Always confirm the program allows takeover testing and that the bucket is not a production asset of a third party.
+
+### Origin IP signals
+
+- Historical DNS (RapidDNS, SecurityTrails, ViewDNS) for A/AAAA records that pre-date CDN migration.
+- Certificate transparency for certs issued to the origin hostname.
+- Favicon hash or unique response body that matches the CDN front but resolves differently on direct IP.
+
+Pitfall: Hitting an origin IP can bypass rate limits or WAF rules and may be out of scope if the program lists “CDN only.” Stop at discovery; do not exploit further without explicit permission.
+
+Sources:
+- https://github.com/Cyber-note/Full-Bug-Bounty-Hunting-Methodology-2026 (raw README fetched Dec 2026)
+- https://blog.rapiddns.io/posts/find-origin-ip-dns-history/ (RapidDNS origin IP walkthrough)
 
 <!-- backlinks:auto-start -->
 

@@ -164,7 +164,30 @@ Related: [[Recon-Methodology|recon methodology]], [[Validation-Skill|validation 
 Related operational skill: [[Agentic-Scope-Enforcement|agentic scope enforcement skill]]
 
 ## Related
+
+- Origin IP and cloud takeover skill (`skills/origin-ip-takeover-skill.md`) — deterministic follow-up after agentic recon proposes cloud candidates.
 - [[Bugbounty-Fyi-MCP|bugbounty.fyi MCP]]
+
+
+
+## Adaptive Agentic Recon Pipelines (additive 2026)
+
+Purpose: Document production-style agentic recon systems that adjust downstream steps based on intermediate findings, while keeping the human in the authorization and validation loop.
+
+### Observed patterns
+
+- **ReconNinja**: 38-phase pipeline (passive OSINT → port scan → web discovery → cloud intel → CVE lookup → AI analysis) with optional attack-path generation. Useful as a reference for what a full agentic loop can contain.
+- **Reconator v2**: DAG-based with mid-pipeline AI checkpoints that re-prioritize targets and generate wordlists from discoveries already made.
+- **Outtake Recon Agent**: Long-running cybercrime investigation agent that starts from a single indicator, builds a graph of infrastructure, and produces a structured report in 15–45 minutes. Demonstrates the same reason-act-observe loop applied to OSINT-scale work.
+
+When to use in bug bounty: Only against assets that are explicitly in scope and only after a deterministic scope gate (see [[Agentic-Scope-Enforcement]]) has approved the target list. Let the agent propose the next command; you approve or rewrite it. Never let an agent submit a report.
+
+Pitfall: Adaptive pipelines can expand scope faster than a human notices. Pair every run with the scope-enforcement skill and a hard rate budget.
+
+Sources:
+- https://www.redsecuretech.co.uk/blog/post/ai-recon-tools-automating-osint-and-attack-surface-mapping/1760 (ReconNinja, Reconator, reNgine, Sn1per SE)
+- https://www.outtake.ai/blog/building-a-cybercrime-investigation-agent (Outtake Recon Agent architecture)
+- OPSWAT Agentic Offensive Frameworks landscape summary (ARTEX, Cairn dominant in operational records; public blog Dec 2026)
 
 <!-- backlinks:auto-start -->
 

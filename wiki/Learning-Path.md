@@ -88,6 +88,11 @@ Related pages: [[Recon-Methodology]], [[Tooling-2026]]
 - Web3 / smart contracts: [[Web3-Smart-Contract-Playbook|Web3 playbook]]
 - Access control / IDOR: [[Access-Control-Playbook|access control playbook]]
 
+
+## Related
+
+- Origin IP and cloud takeover skill (`skills/origin-ip-takeover-skill.md`) — practical recon extension after the core methodology.
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

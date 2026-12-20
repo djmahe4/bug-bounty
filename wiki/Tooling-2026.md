@@ -38,6 +38,8 @@ Current practical tooling for bug-bounty work. Prefer official install methods a
 Related pages: [[AI-Agentic-Workflows]], [[Recon-Methodology]]
 
 ## Related 2026 surfaces
+
+- Origin IP and cloud takeover skill (`skills/origin-ip-takeover-skill.md`) — command-level workflow for dangling CNAME and origin discovery.
 - [[Bugbounty-Fyi-MCP|bugbounty.fyi MCP]]
 
 

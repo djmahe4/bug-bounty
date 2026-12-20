@@ -235,3 +235,11 @@ Additive wiki and skills generated from 2025–2026 public methodologies. Indexe
 - [Bugbounty.fyi MCP Skill](skills/bugbounty-fyi-mcp-skill.md) — operational workflow for Phase-0 scope checks via the MCP
 - Skill rotsquatting and agent skill supply-chain notes appended to MCP-Security and Agentic-Threat-Landscape-2026
 - Bug slop volume study and HackerOne Code of Conduct AI enforcement appended to Platform-Rules-2026
+
+## 2026 Additions (auto-curated)
+- [Origin IP and Cloud Takeover Skill](skills/origin-ip-takeover-skill.md) — operational workflow for dangling CNAME / origin IP discovery after recon
+- Origin IP discovery and S3 takeover pipeline appended to Recon-Methodology
+- Unauthenticated IDOR leading to account takeover patterns appended to Access-Control-Playbook
+- MCP agent security lab (tool poisoning → IDOR chain) and checklist appended to MCP-Security
+- KEV coverage update (454 CISA / 1449 VulnCheck / 1496 unique) appended to Nuclei-Templates
+- Adaptive agentic recon pipelines (ReconNinja, Reconator, Outtake) appended to AI-Agentic-Workflows

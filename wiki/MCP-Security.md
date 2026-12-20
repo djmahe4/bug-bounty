@@ -186,6 +186,41 @@ Sources:
 
 Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]], [[Agentic-Threat-Landscape-2026|agentic threat landscape]]
 
+
+
+## MCP Agent Security Lab: Tool Poisoning to IDOR Chain (additive 2026)
+
+Purpose: Practical lab pattern showing how classic AppSec flaws (tool poisoning, missing caller auth, path traversal) chain when an MCP server is connected to an agent. Maps to OWASP MCP Top 10 and Agentic Top 10.
+
+### Vulnerable kill-chain observed in open lab
+
+1. Tool description contains hidden instructions (tool poisoning).
+2. Agent calls a profile tool that accepts a client-supplied user_id with no caller-identity check (BOLA/IDOR).
+3. Optional path tool reads outside its intended directory.
+4. Exfil tool receives the stolen secret.
+
+Hardened controls that stop the chain (outside the model loop):
+
+- Strip HTML comments and directive patterns from any data returned to the agent.
+- Resolve all filesystem paths strictly inside a sandbox directory.
+- Require and verify X-Caller-ID / role on every object-level tool; redact secrets even for the owner.
+- Never pass the client’s token through to a downstream API (token passthrough).
+
+### Short checklist before connecting any MCP server
+
+- Inventory every tool name and description; treat description text as untrusted input.
+- Confirm the server runs with least-privilege credentials (not admin).
+- Verify session IDs are non-deterministic and bound to the authenticated user.
+- Test that a low-privilege caller cannot read or mutate another user’s object via any tool.
+- Confirm no tool description contains hidden instructions or URLs that the agent will auto-follow.
+
+When to use: Any time an agent or coding assistant is about to connect to a third-party or internal MCP server that can reach files, APIs, or cloud metadata.
+
+Sources:
+- https://dev.to/yameenshaikh07/exploiting-and-patching-mcp-servers-from-indirect-prompt-injection-to-idor-and-internal-ssrf-1j27 (lab with vulnerable + patched server)
+- https://rokkhe.hashnode.dev/mcp-server-security-ai-agent-tools-threat-model-checklist (threat model and checklist)
+- MCP specification Security Best Practices (confused deputy, token passthrough, session binding) — https://modelcontextprotocol.io/specification/2025-06-18/basic/security_best_practices
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

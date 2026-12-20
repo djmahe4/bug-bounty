@@ -275,6 +275,26 @@ Sources:
 
 Related: [[Nuclei-Condition-Templates|condition templates]], [[Recon-Methodology|recon methodology]]
 
+
+
+## KEV Coverage Update (additive December 2026)
+
+Purpose: Keep the known-exploited surface current. ProjectDiscovery nuclei-templates now covers a large fraction of CISA and VulnCheck KEVs.
+
+| Source | Templates | Command |
+|--------|-----------|---------|
+| CISA KEV | 454 | `nuclei -tags kev` |
+| VulnCheck KEV | 1449 | `nuclei -tags vkev` |
+| Both (unique) | 1496 | `nuclei -tags kev,vkev` |
+
+Why it works: Actively exploited vulnerabilities remain the highest-signal starting point for many programs. When to use: After you have a live host list from recon, before broad dast/fuzzing runs. Prefer the official templates over third-party aggregators when the same CVE exists in both.
+
+Pitfall: KEV templates still require the vulnerable software to be present and reachable; a hit is a candidate, not a confirmed finding. Always validate with the seven-question gate.
+
+Sources:
+- https://github.com/projectdiscovery/nuclei-templates (README KEV table, fetched Dec 2026)
+- https://nuclei.projectdiscovery.io (official docs)
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
