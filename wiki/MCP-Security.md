@@ -221,6 +221,22 @@ Sources:
 - https://rokkhe.hashnode.dev/mcp-server-security-ai-agent-tools-threat-model-checklist (threat model and checklist)
 - MCP specification Security Best Practices (confused deputy, token passthrough, session binding) — https://modelcontextprotocol.io/specification/2025-06-18/basic/security_best_practices
 
+
+## State of MCP Security 2026 Audit (additive)
+
+Michael Good’s December 2026 deterministic audit of the top 100 open-source MCP servers (5,066 tools across 94 repositories) found:
+
+- 99 % make no externalized authorization decision.
+- 47.9 % expose an ungated lethal trifecta (read private data + ingest untrusted content + send data out or change state).
+- 38.1 % of remote servers have no inbound authentication.
+
+Why it works: the numbers quantify the authorization gap that earlier write-ups described qualitatively. When to use: before connecting any community or third-party MCP server, and when prioritizing which servers to audit first.
+
+Sources:
+- https://michaelcgood.com/research/state-of-mcp-security/
+
+Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

@@ -295,6 +295,18 @@ Sources:
 - https://github.com/projectdiscovery/nuclei-templates (README KEV table, fetched Dec 2026)
 - https://nuclei.projectdiscovery.io (official docs)
 
+
+## Nuclei 3.11.1 Notes (additive 2026)
+
+ProjectDiscovery released Nuclei 3.11.1 on 8 August 2026. The README continues to warn of breaking changes between releases. Templates remain in the separate nuclei-templates repository; a first run with update checks installs them into `~/nuclei-templates` if the directory is missing. Code templates require signing and the `-code` flag.
+
+Why it works: knowing the current stable release and the separation of binary vs templates avoids version skew when validating custom or community templates. When to use: before any template scan or when writing new templates.
+
+Sources:
+- https://www.darknet.org.uk/2026/12/nuclei-template-vulnerability-scanner-projectdiscovery/
+
+Related: [[Nuclei-Condition-Templates|condition templates]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

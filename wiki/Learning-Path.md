@@ -93,6 +93,8 @@ Related pages: [[Recon-Methodology]], [[Tooling-2026]]
 
 - Origin IP and cloud takeover skill (`skills/origin-ip-takeover-skill.md`) — practical recon extension after the core methodology.
 
+- [target triage skill](../skills/target-triage-skill.md)
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

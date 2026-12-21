@@ -243,3 +243,10 @@ Additive wiki and skills generated from 2025–2026 public methodologies. Indexe
 - MCP agent security lab (tool poisoning → IDOR chain) and checklist appended to MCP-Security
 - KEV coverage update (454 CISA / 1449 VulnCheck / 1496 unique) appended to Nuclei-Templates
 - Adaptive agentic recon pipelines (ReconNinja, Reconator, Outtake) appended to AI-Agentic-Workflows
+
+## 2026 Additions (auto-curated)
+- [Target Triage Skill](skills/target-triage-skill.md) — 30-minute go/no-go filter (scope + cheap gaps: DMARC, dangling CNAMEs, version leaks) before full recon
+- 30-Minute Target Filter section appended to Recon-Methodology
+- State of MCP Security 2026 audit (99 % no externalized auth, lethal trifecta) appended to MCP-Security
+- CyberStrikeAI / AOF lessons appended to AI-Agentic-Workflows
+- Nuclei 3.11.1 notes appended to Nuclei-Templates

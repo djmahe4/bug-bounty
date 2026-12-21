@@ -174,6 +174,28 @@ Sources:
 - https://github.com/Cyber-note/Full-Bug-Bounty-Hunting-Methodology-2026 (raw README fetched Dec 2026)
 - https://blog.rapiddns.io/posts/find-origin-ip-dns-history/ (RapidDNS origin IP walkthrough)
 
+
+## 30-Minute Target Filter (additive 2026)
+
+Purpose: Rapid go/no-go filter before full enumeration. Surface high-hit-rate, low-skill gaps that many hunters skip.
+
+Workflow (≈30 min):
+1. Read scope and rules (5 min) — note suspensions, mobile-only, or rate limits.
+2. Cheap gaps (10 min):
+   - DMARC/SPF: `dig +short TXT _dmarc.example.com` — `p=none` on a sending domain is often reportable.
+   - Dangling CNAMEs to unclaimed S3/GCS/Azure/Heroku.
+   - Version or health endpoints (`/status`, `/health`, `/.well-known/`) and JS bundles with keys or internal hosts.
+3. Light API probe (10 min) — which endpoints return 200 without a token; CORS reflection.
+4. Decide: continue only if at least one concrete candidate appeared.
+
+Why it works: the first 30 minutes filter targets that will not pay; the gaps are usually in DNS, forgotten endpoints, or shallow auth checks. When to use: at the start of every engagement, before Phase 1 subdomain enum or any agentic pipeline.
+
+Sources:
+- https://dev.to/kaizhou_sec/i-gave-an-ai-30-days-to-make-real-money-heres-day-1-g4d
+- https://raw.githubusercontent.com/su6osec/Bug-Bounty-Hunting-Methodology-2026/main/README.md
+
+Related: [target triage skill](../skills/target-triage-skill.md)
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

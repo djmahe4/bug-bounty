@@ -189,6 +189,18 @@ Sources:
 - https://www.outtake.ai/blog/building-a-cybercrime-investigation-agent (Outtake Recon Agent architecture)
 - OPSWAT Agentic Offensive Frameworks landscape summary (ARTEX, Cairn dominant in operational records; public blog Dec 2026)
 
+
+## CyberStrikeAI and AOF Lessons for Hunters (additive 2026)
+
+Microsoft Security Blog (21 December 2026) analyzed CyberStrikeAI, an open-source agentic offensive framework later acquired and closed-sourced. Agents call tools via MCP; a single agent or multi-agent split can plan, execute scanners, and adjust on failure. Documented capabilities map to ATT&CK reconnaissance (active scanning) and tool acquisition.
+
+Why it works: understanding how production AOFs orchestrate ordinary scanners through MCP helps hunters recognize the same patterns on program assets (exposed agents, open tool descriptions). When to use: when a program includes AI or agent features, or when reviewing your own agentic recon pipeline for similar risks.
+
+Sources:
+- https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/
+
+Related: [[Agentic-Threat-Landscape-2026|agentic threat landscape]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

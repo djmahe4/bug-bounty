@@ -47,6 +47,8 @@ See [[Cloud-IAM-Playbook|cloud IAM playbook]] for metadata and storage checks, [
 
 Also see [[Nuclei-Condition-Templates|condition templates]] for writing higher-confidence Nuclei checks and [[Agentic-Threat-Landscape-2026|agentic threat landscape]] for 2026 framework awareness.
 
+- [target triage skill](../skills/target-triage-skill.md) — 30-minute go/no-go filter before full recon
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

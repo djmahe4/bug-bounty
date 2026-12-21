@@ -38,6 +38,8 @@ Last reviewed: 2026-11-25
 ## Related
 - [[Bugbounty-Fyi-MCP|bugbounty.fyi MCP]]
 
+- [30-minute target triage](../skills/target-triage-skill.md)
+
 <!-- backlinks:auto-start -->
 
 _No backlinks yet._
