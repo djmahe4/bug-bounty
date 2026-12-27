@@ -250,3 +250,11 @@ Additive wiki and skills generated from 2025–2026 public methodologies. Indexe
 - State of MCP Security 2026 audit (99 % no externalized auth, lethal trifecta) appended to MCP-Security
 - CyberStrikeAI / AOF lessons appended to AI-Agentic-Workflows
 - Nuclei 3.11.1 notes appended to Nuclei-Templates
+
+## 2026 Additions (auto-curated)
+- Nuclei Templates v10.5.5 year-end notes (302 new templates, 136 CVEs, precondition and third-party tag fixes) appended to Nuclei-Templates
+- December 2026 MCP credential/auth failures (GHSA-wmqp-mjqx-wrvr git stderr leak, CVE-2026-157275 mcp-memory-service OAuth, FastMCP schema RCE) appended to MCP-Security
+- ExtraHop AOF co-location with classic tools (ARTEX 551, CyberStrikeAI 176, Nmap/ffuf/Nuclei) appended to Agentic-Threat-Landscape-2026
+- Adaptive recon pipelines (ReconNinja, Reconator, Outtake, Microsoft Perception) appended to AI-Agentic-Workflows
+- 2026 platform validation and severity-required rules appended to Platform-Rules-2026
+- [Nuclei HTTP Fuzzing Skill](skills/nuclei-http-fuzzing-skill.md) — operational workflow for condition-style HTTP fuzzing templates

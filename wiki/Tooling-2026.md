@@ -49,6 +49,9 @@ Also see [[Nuclei-Condition-Templates|condition templates]] for writing higher-c
 
 - [target triage skill](../skills/target-triage-skill.md) — 30-minute go/no-go filter before full recon
 
+
+Related: [Nuclei HTTP fuzzing skill](../skills/nuclei-http-fuzzing-skill.md)
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

@@ -99,6 +99,9 @@ nuclei -validate -t condition-template.yaml
 
 Related: [[Nuclei-Templates|Nuclei templates]], [[Tooling-2026|tooling]], [[Validation-Skill|validation]]
 
+
+Related: [HTTP fuzzing skill](../skills/nuclei-http-fuzzing-skill.md)
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

@@ -237,6 +237,21 @@ Sources:
 
 Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
 
+
+## December 2026 MCP Credential and Auth Failures (additive)
+
+- GHSA-wmqp-mjqx-wrvr (mcp-server-git <= 2026.12.18): on partial clones, failing promisor lazy-fetch returns unsanitized git stderr that can leak credentials placed in the username segment or query/fragment of remote URLs into the model context. Fixed path redacts on all error returns.
+- CVE-2026-157275 (mcp-memory-service < 11.8.2, CVSS 9.3): when OAuth is enabled and Dynamic Client Registration is open by default, an unauthenticated attacker can obtain a bearer token with read/write scope via client_credentials grant.
+- FastMCP GHSA-c2xp-w798-5c6j: a malicious MCP server can supply a JSON schema whose root $ref resolves to an internal function, leading to code execution in the client (affected ranges up to 4.2.10; upgrade to 3.4.17 / 4.2.11).
+
+Why it works: these are concrete, recently disclosed failures that appear in agent toolchains hunters may encounter or configure. When to use: when inventorying in-scope MCP servers or hardening your own agentic recon agents before connecting any remote server.
+
+Sources:
+- https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-wmqp-mjqx-wrvr
+- https://securityonline.info/cve-watchtower/cve-2026-157275/
+
+Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]], [[Agentic-Scope-Enforcement|scope enforcement]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

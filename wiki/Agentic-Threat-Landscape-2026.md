@@ -76,6 +76,18 @@ Sources:
 
 Related: [[MCP-Security|MCP security]], [[AI-Agent-Exposure-Playbook|AI agent exposure]]
 
+
+## ExtraHop Observations on Agentic Offensive Frameworks (additive December 2026)
+
+ExtraHop Threat Labs examined publicly accessible directory listings (Hunt.io AttackCapture, 31 Oct–30 Nov 2026). Of 756 servers associated with nine agentic offensive frameworks, 237 contained recognizable traditional offensive tools. ARTEX appeared on 551 servers, CyberStrikeAI on 176; 53 servers carried tags for multiple frameworks. Reconnaissance scanners were the most common category, followed by tunnels/proxies. Nmap and ffuf appeared with six of the nine frameworks; Nuclei with five. Other staged tools included Chisel, Mimikatz, and Impacket.
+
+Why it works: it shows agentic frameworks are frequently co-located with classic scanners rather than replacing them, giving hunters concrete signals (exposed tool directories, nuclei/nmap binaries) during passive agent discovery. When to use: when hunting for exposed agentic recon infrastructure or when reviewing the tooling surface of in-scope AI features.
+
+Sources:
+- https://gbhackers.com/agentic-ai-frameworks/
+
+Related: [[AI-Agentic-Workflows|agentic workflows]], [[AI-Agent-Exposure-Playbook|AI agent exposure]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks

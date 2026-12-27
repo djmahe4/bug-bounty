@@ -307,6 +307,19 @@ Sources:
 
 Related: [[Nuclei-Condition-Templates|condition templates]]
 
+
+## Nuclei Templates v10.5.5 Year-End Notes (additive December 2026)
+
+ProjectDiscovery published nuclei-templates v10.5.5 (year-end release). Highlights include 302 new templates and 136 new CVEs, 52 first-time contributions, and several reliability fixes: CVE-2020-36333 tagged intrusive; pre-condition guards added for FreeSWITCH and similar; 16 templates that contact fixed third-party hosts now tagged third-party (excludable with -etags); nine templates updated so every check in a follow-up matcher must succeed.
+
+Why it works: the release improves signal on actively maintained templates and reduces false positives from missing preconditions. When to use: after updating templates (`nuclei -update-templates`) and before large scans; prefer official templates for CVE coverage.
+
+Sources:
+- https://newreleases.io/project/github/projectdiscovery/nuclei-templates/release/v10.5.5
+- https://github.com/projectdiscovery/nuclei-templates
+
+Related: [[Nuclei-Condition-Templates|condition templates]], [HTTP fuzzing skill](../skills/nuclei-http-fuzzing-skill.md)
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
