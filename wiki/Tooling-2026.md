@@ -41,7 +41,7 @@ Related pages: [[AI-Agentic-Workflows]], [[Recon-Methodology]]
 
 - Origin IP and cloud takeover skill (`skills/origin-ip-takeover-skill.md`) — command-level workflow for dangling CNAME and origin discovery.
 - [[Bugbounty-Fyi-MCP|bugbounty.fyi MCP]]
-- [[skills/mcp-year-end-rce-audit-skill|MCP year-end RCE audit skill]]
+- MCP year-end RCE audit skill (skills/mcp-year-end-rce-audit-skill.md)
 
 
 See [[Cloud-IAM-Playbook|cloud IAM playbook]] for metadata and storage checks, [[MCP-Security|MCP security]] for server review, and [[Web3-Smart-Contract-Playbook|Web3 playbook]] for smart-contract tooling (Slither, Foundry).

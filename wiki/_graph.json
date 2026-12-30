@@ -1,6 +1,6 @@
 {
   "broken": [],
-  "generated_at": "2026-12-27T22:42:50Z",
+  "generated_at": "2026-12-30T22:42:46Z",
   "orphans": [],
   "pages": {
     "access-control-playbook": {
@@ -196,7 +196,8 @@
         "ai-agentic-workflows",
         "home",
         "recon-methodology",
-        "tooling-2026"
+        "tooling-2026",
+        "web3-smart-contract-playbook"
       ],
       "out_links": [
         "ai-agentic-workflows",
@@ -521,6 +522,7 @@
       "out_links": [
         "ai-agent-exposure-playbook",
         "ai-agentic-workflows",
+        "bugbounty-fyi-mcp",
         "learning-path",
         "nuclei-templates",
         "validation-skill"
