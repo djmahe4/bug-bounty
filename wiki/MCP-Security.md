@@ -252,6 +252,24 @@ Sources:
 
 Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]], [[Agentic-Scope-Enforcement|scope enforcement]]
 
+## Year-End December 2026 MCP Unauthenticated RCE Wave (additive 2026-12-31)
+
+Late December 2026 brought a second wave of actively exploited unauthenticated HTTP RCEs and related failures in MCP servers and SDKs:
+
+- CVE-2026-81735 (ByteDance UI-TARS / @agent-infra mcp-http-server ≤1.2.4 and related command/filesystem servers ≤1.2.29, CVSS 10.0, VulnCheck KEV): default bind to all interfaces (`::`) with zero authentication in HTTP/SSE mode enables unauthenticated RCE via `run_command`/`run_script`. No patched npm release (repo archived Nov 9); npm packages deprecated with warning on 30 Dec. Stop HTTP mode immediately.
+- CVE-2026-82515 / CVE-2026-82516 (Pulumi MCP Server 0.1.6–<0.3.0, CVSS 9.3–9.8): self-hosted HTTP transport bound without authentication; remote attacker can load arbitrary providers (RCE + cloud token theft). Fixed in ≥0.3.0.
+- Spec note (MCP 2026-07-28): handshake and protocol sessions removed; every request must carry its own version/token. Servers must refuse mismatched headers.
+
+Why it works: many community MCP servers still ship with optional or absent auth and bind to 0.0.0.0 by default. When to use: before connecting any remote HTTP MCP server, and when auditing agent toolchains that install community packages.
+
+Sources:
+- https://appsec-labs.com/mcp-server-security-testing/
+- https://mcp.so/blog/mcp-security-best-practices
+- https://corgea.com/research/ui-tars-agent-infra-mcp-server-unauthenticated-rce-cve-2026-81735-december-2026
+- https://theinjection.dev/learn/mcp/
+
+Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]], [[skills/mcp-year-end-rce-audit-skill|year-end MCP RCE audit skill]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
