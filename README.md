@@ -258,3 +258,10 @@ Additive wiki and skills generated from 2025–2026 public methodologies. Indexe
 - Adaptive recon pipelines (ReconNinja, Reconator, Outtake, Microsoft Perception) appended to AI-Agentic-Workflows
 - 2026 platform validation and severity-required rules appended to Platform-Rules-2026
 - [Nuclei HTTP Fuzzing Skill](skills/nuclei-http-fuzzing-skill.md) — operational workflow for condition-style HTTP fuzzing templates
+
+## 2026 Additions (auto-curated)
+- Year-end December 2026 MCP unauthenticated RCE wave (UI-TARS CVE-2026-81735 CVSS 10 KEV no npm fix, Pulumi CVE-2026-82515) appended to MCP-Security
+- Two-account IDOR/BOLA method refinement appended to Access-Control-Playbook
+- pathbreak-audit AWS IAM escalation CLI notes appended to Cloud-IAM-Playbook
+- Immunefi high-ceiling ($5M–$10M) and bugbounty.fyi tracking notes appended to Web3-Smart-Contract-Playbook
+- [MCP Year-End RCE Audit Skill](skills/mcp-year-end-rce-audit-skill.md) — operational checklist for late-Dec 2026 unauthenticated RCE/auth failures before connecting MCP servers
