@@ -83,6 +83,19 @@ Sources:
 
 Related: [[AI-Agent-Exposure-Playbook|AI agent exposure]]
 
+## Immunefi High Ceilings and Tracking (additive 2026-12-31)
+
+As of late December 2026 Immunefi continues to host programs with ceilings of $5M–$10M for critical findings (e.g., Sky, TENET, Spark, GMX, LayerZero, Stargate). bugbounty.fyi tracks live scope, rewards, and changes hourly across Immunefi and other platforms.
+
+Why it works: high ceilings concentrate researcher attention; clean, minimal on-chain PoCs still clear AI-assisted triage. When to use: when selecting which protocol to invest deep review time in; always confirm current scope and excluded issues on the program page.
+
+Sources:
+- https://smartcontractshacking.com/tools/web3-auditing-competitions-and-bug-bounties/immunefi
+- https://bugbounty.fyi/programs?sort=reward
+- https://immunefi.com/bug-bounty/
+
+Related: [[Bugbounty-Fyi-MCP|bugbounty.fyi MCP]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
