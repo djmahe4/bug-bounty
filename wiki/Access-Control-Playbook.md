@@ -151,6 +151,26 @@ Sources:
 - Public HackerOne disclosures of unauthenticated profile-update IDOR leading to recovery ATO (class observed in 2026 DoD-related reports)
 - https://dev.to/sekhonetz/testing-rest-api-authorization-flaws-a-practical-guide-to-catching-idorbola-40fh (practical IDOR/BOLA locations)
 
+## Two-Account Method Refinement for IDOR/BOLA (additive 2026-12-31)
+
+Recent guides emphasize the two-account method as the reliable way to find object-level authorization gaps in 2026 APIs and SPAs. Map every object reference (path, query, body, header, GraphQL arg), then replay each from a second account of the same role. Cover every HTTP verb and secondary endpoints (export, download, print, invite).
+
+Concrete checklist:
+
+1. Two accounts of identical role (A and B); optionally one higher-privilege if available.
+2. Capture every request that returns or mutates an object belonging to A.
+3. Substitute B’s identifiers and replay with A’s credentials.
+4. Confirm the response contains B’s data or accepts the mutation.
+5. Stop at minimal proof; never bulk-collect.
+
+Why it works: servers that trust client-supplied identifiers without an ownership check fail this test consistently. When to use: after mapping the authenticated surface of any multi-user API or SPA; export/download endpoints are frequently overlooked.
+
+Sources:
+- https://appsec-labs.com/how-to-test-for-idor/
+- https://securehyperloop.com/bug-bounty/idor
+
+Related: [[Validation-Skill|validation]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
