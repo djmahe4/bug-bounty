@@ -120,6 +120,23 @@ Sources:
 
 Related: [[Access-Control-Playbook|access control]], [[Dorking-Arsenal|dorking]]
 
+## pathbreak-audit for AWS IAM Escalation Paths (additive 2026-12-31)
+
+pathbreak-audit is an open-source CLI that scans AWS IAM policies for roles and users whose permissions can escalate to administrator. It ranks self-granting actions (iam:AttachRolePolicy, etc.) above pure lateral movement and flags toxic combinations such as iam:PassRole + lambda:CreateFunction.
+
+```bash
+# After obtaining scoped credentials via legitimate PoC
+pathbreak-audit --profile target-role
+# Reviews direct findings and toxic combinations; data-access checks off by default
+```
+
+Why it works: many cloud programs still expose over-privileged roles or missing SCPs; the tool surfaces concrete escalation paths from a starting principal. When to use: after you have a low-privilege credential in scope and need to map privilege-escalation potential without broad scanning.
+
+Sources:
+- https://4sysops.com/archives/pathbreak-audit-finds-aws-iam-roles-that-can-escalate-to-admin/
+
+Related: [[Access-Control-Playbook|access control]]
+
 <!-- backlinks:auto-start -->
 
 ## Backlinks
