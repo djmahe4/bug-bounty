@@ -167,6 +167,7 @@ Related operational skill: [[Agentic-Scope-Enforcement|agentic scope enforcement
 
 - Origin IP and cloud takeover skill (`skills/origin-ip-takeover-skill.md`) — deterministic follow-up after agentic recon proposes cloud candidates.
 - [[Bugbounty-Fyi-MCP|bugbounty.fyi MCP]]
+- [[skills/mcp-year-end-rce-audit-skill|MCP year-end RCE audit skill]]
 
 
 
